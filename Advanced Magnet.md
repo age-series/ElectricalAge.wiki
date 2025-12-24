@@ -1,0 +1,2 @@
+One advanced magnet can be obtained by putting two alloy ingots into a
+magnetizer.

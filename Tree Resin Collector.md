@@ -1,0 +1,20 @@
+
+**Block**
+blockname: Tree Resin Collector
+requirements: Any kind of Wood
+image: Tree-Resin-Collector-on-Birch-Wood
+poweredby: None
+type: Single
+stackable: Yes
+
+This is usually the first block that player will craft
+in Electrical Age. It\'s used for obtaining [Resin](Resin.md).
+
+## Obtaining
+
+![Tree_Resin_Collector_Crafting.png](img/Tree_Resin_Collector_Crafting.png)
+
+## Usage
+
+Just place it on any side of the wood block, it will accumulate
+[Resin](Resin.md) over time.

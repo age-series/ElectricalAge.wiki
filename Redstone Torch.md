@@ -1,0 +1,4 @@
+This is a core Minecraft item and you can learn more about it by
+following the link below
+
+<https://minecraft.fandom.com/wiki/Redstone_Torch>

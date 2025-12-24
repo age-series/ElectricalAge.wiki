@@ -1,0 +1,98 @@
+
+**Block**
+blockname: Battery Charger
+image: BatteryCharger
+type: Single
+poweredby: Varied Voltages
+
+
+
+The Battery Charger can be used to recharge electrical items. To power
+the device, you have to connect a 50v or 200v source to the charger with
+[electrical cables](Electrical_Cables.md).
+
+It can charge the following:
+
+- [Portable Battery](Portable_Battery.md)
+- [Portable Battery Pack](Portable_Battery.md)
+- [Portable Condensator](Portable_Condensator.md)
+- [Portable Condensator Pack](Portable_Condensator.md)
+- [Small Flashlight](Small_Flashlight.md),
+- [Portable Electrical Mining
+  Drill](Portable_Electrical_Mining_Drill.md)
+- [Portable Electrical Axe](Portable_Electrical_Axe.md)
+- [X-Ray Scanner](X-Ray_Scanner.md)
+- [E-Coal Armour](E-Coal_Armour.md).
+
+To speed up charging process, you can use [machine
+boosters](Machine_Booster.md). The maximum number of [machine
+boosters](Machine_Booster.md) per device is 5.
+
+## Crafting and informations
+
+### Weak 50 V Battery Charger
+
+- **Nominal charging power** : 200W
+
+
+**Crafting Grid**
+Slot 1: Redstone
+Slot 2: Iron_Ingot
+Slot 3: Redstone
+Slot 4: Iron_Ingot
+Slot 5: Iron_Ingot
+Slot 6: Iron_Ingot
+Slot 7: Redstone
+Slot 8: Low_Voltage_Cable
+Slot 9: Redstone
+result: Battery_Charger
+
+
+
+### 50 V Battery Charger
+
+- **Nominal charging power** : 400W
+
+
+**Crafting Grid**
+Slot 1: Redstone
+Slot 2: Iron_Ingot
+Slot 3: Redstone
+Slot 4: Iron_Ingot
+Slot 5: Cheap_Chip
+Slot 6: Iron_Ingot
+Slot 7: Redstone
+Slot 8: Low_Voltage_Cable
+Slot 9: Redstone
+result: Battery_Charger
+
+
+
+### 200V Battery Charger
+
+- **Nominal charging power** : 1000W
+
+
+**Crafting Grid**
+Slot 1: Redstone
+Slot 2: Iron_Ingot
+Slot 3: Redstone
+Slot 4: Iron_Ingot
+Slot 5: Advanced_Chip
+Slot 6: Iron_Ingot
+Slot 7: Redstone
+Slot 8: Medium_Voltage_Cable
+Slot 9: Redstone
+result: Battery_Charger
+
+
+
+## See also
+
+- [Machine Booster](Machine_Booster.md)
+- [Portable Battery](Portable_Battery.md)
+- [Portable Condensator](Portable_Condensator.md)
+- [Electrical Source](Electrical_Source.md)
+
+**Category:** Blocks **Category:** Category:50 Volts **Category:**
+Category:200 Volts

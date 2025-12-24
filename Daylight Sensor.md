@@ -1,0 +1,31 @@
+
+**Block**
+blockname: Daylight Sensor
+image: Daylight_Sensor
+requirements: Daylight
+type: Single
+poweredby: Signal
+
+The Electrical Daylight Sensor provides an electrical
+signal depending on the strength of sunlight, which shines on the
+sensor.
+
+The sensor works only with sunlight. It provides 50V (100%) at noon and
+0V (0%) in the night.
+
+## Crafting
+
+
+**Crafting Grid**
+Slot 1: Daylightsensor
+Slot 2: RtV_Converter
+result: Daylight_Sensor
+
+
+
+## See also
+
+- [Light Sensor](Light_Sensor.md)
+- [Signal Cable](Signal_Cable.md)
+
+**Category:** Blocks

@@ -1,0 +1,2 @@
+One basic magnet can be obtained by putting two iron ingots into a
+magnetizer.
