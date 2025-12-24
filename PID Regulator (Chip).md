@@ -8,4 +8,4 @@ let Ki and Kd 0.
 
 ## See also
 
-- [wikipedia:PID_controller](wikipedia:PID_controller.md)
+- [wikipedia:PID_controller](wikipedia:PID_controller)

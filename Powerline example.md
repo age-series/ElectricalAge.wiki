@@ -72,4 +72,4 @@ Now end user can do whatever he wants to
 This simple example is one of millions of ways of using powerlines. I
 hope you see the potential.
 
-**Category:** [Category: Example](Category_Example.md)
+**Category:** [Category: Example](Category_Example)

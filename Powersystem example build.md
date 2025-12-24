@@ -114,4 +114,4 @@ The desert Village (5. from overview)\
 \
 Here comes a step by step image tutorial how to make a power system.
 
-**Category:** [Category: Example](Category_Example.md)
+**Category:** [Category: Example](Category_Example)

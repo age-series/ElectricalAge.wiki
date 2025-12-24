@@ -14,7 +14,7 @@ types of solar panels - Solar Panel (Static) and Rotating Solar Panel.
 
 Rotating Solar Panel can track sun movement and produce electricity more
 effectively than static panel. In order for it to follow the sun, a
-[Solar Tracker](Solar_Tracker.md) is needed. It can also be set manually
+[Solar Tracker](Solar_Tracker) is needed. It can also be set manually
 if one cannot obtain the resources to make the tracker.
 
 ## Usage and behavior
@@ -96,5 +96,5 @@ TODO: Add 200v panels
 
 ## See also
 
-- [Solar Tracker](Solar_Tracker.md)
-- [Electrical Cables](Electrical_Cables.md)
+- [Solar Tracker](Solar_Tracker)
+- [Electrical Cables](Electrical_Cables)

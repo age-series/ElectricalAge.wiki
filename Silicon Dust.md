@@ -1,5 +1,5 @@
 Silicon Dust is dust created by running sand through the
-[Macerator](Macerator.md)
+[Macerator](Macerator)
 
 After being smelted in a furnace, the resulting ingots can be used to
 make most chips, or be pressed to make Solar Panels.

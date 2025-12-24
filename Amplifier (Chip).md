@@ -4,4 +4,4 @@ configurable (GUI) factor. The output voltage can be in the range
 
 ## See also
 
-- [wikipedia:Amplifier](wikipedia:Amplifier.md)
+- [wikipedia:Amplifier](wikipedia:Amplifier)

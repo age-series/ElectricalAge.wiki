@@ -4,7 +4,7 @@ itemname: Iron Plate
 renewable: No
 
 Iron plates are made in the [Plate
-Machine](Plate_Machine.md).
+Machine](Plate_Machine).
 
 ## Usage
 

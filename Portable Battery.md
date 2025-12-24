@@ -7,10 +7,10 @@ poweredby: Stored Energy
 
 
 The Portable Battery can storage electrical energy and can be used in
-small portable devices such as the [Digital Watch](Digital_Watch.md) or
-to charge up the [X-Ray Scanner](X-Ray_Scanner.md). Portable Battery
+small portable devices such as the [Digital Watch](Digital_Watch) or
+to charge up the [X-Ray Scanner](X-Ray_Scanner). Portable Battery
 Pack can provide more power to device.\
-It can be charged in [Battery Charger](Battery_Charger.md).
+It can be charged in [Battery Charger](Battery_Charger).
 
 ## Crafting and informations
 
@@ -52,8 +52,8 @@ It can be charged in [Battery Charger](Battery_Charger.md).
 
 ## See also
 
-- [Battery Charger](Battery_Charger.md)
-- [Portable Condensator](Portable_Condensator.md)
-- [X-Ray Scanner](X-Ray_Scanner.md)
+- [Battery Charger](Battery_Charger)
+- [Portable Condensator](Portable_Condensator)
+- [X-Ray Scanner](X-Ray_Scanner)
 
-**Category:** [Category: Items](Category_Items.md)
+**Category:** [Category: Items](Category_Items)

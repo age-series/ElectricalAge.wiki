@@ -17,11 +17,11 @@ Only signal cable can be connected to Signal source.
 
 Signal source voltage can be set after right mouse click on it. It can
 deliver signal voltage between 0V and 50V. You can set voltage above 50V
-but [Signal Cable](Signal_Cable.md) connected to it will explode.
+but [Signal Cable](Signal_Cable) connected to it will explode.
 
 The device have state indicator which lights up when voltage is equal or
 above 25V.
 
 ![Signal source state indicator.](img/Signal_source_light.png)
 
-**Category:** [Category: Blocks](Category_Blocks.md)
+**Category:** [Category: Blocks](Category_Blocks)

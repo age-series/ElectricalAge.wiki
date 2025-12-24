@@ -7,9 +7,9 @@ type: Single
 
 Remote Signal Transmitter can transmit electrical
 signal wirelessly. To transmit electrical signal you have to connect
-[Signal Cable](Signal_Cable.md) to the device.\
+[Signal Cable](Signal_Cable) to the device.\
 Wireless signal has range up to 32 blocks. To increase signal range you
-can use [Signal Repeater](Signal_Repeater.md).\
+can use [Signal Repeater](Signal_Repeater).\
 You can set specified channel name and the signal will be transmitted on
 this channel.
 
@@ -32,8 +32,8 @@ signal for a short period.
 
 ## See also
 
-- [Signal Cable](Signal_Cable.md)
-- [Signal Repeater](Signal_Repeater.md)
-- [Signal Receiver](Signal_Receiver.md)
+- [Signal Cable](Signal_Cable)
+- [Signal Repeater](Signal_Repeater)
+- [Signal Receiver](Signal_Receiver)
 
-**Category:** [Category: Blocks](Category_Blocks.md) [Category: Signal](Category_Signal.md)
+**Category:** [Category: Blocks](Category_Blocks) [Category: Signal](Category_Signal)

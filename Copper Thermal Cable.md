@@ -7,10 +7,10 @@ type: Single
 
 Copper Thermal Cables are used to transfer heat from
 one device to another. They are primarily used in power generation
-setups to link [heat furnaces](Stone_Heat_Furnace.md),
-[turbines](Turbine.md), and [dissipators](Thermal_Dissipator.md). They
+setups to link [heat furnaces](Stone_Heat_Furnace),
+[turbines](Turbine), and [dissipators](Thermal_Dissipator). They
 are also an ingredient in all recipes involving heat energy, making them
-the thermal equivalent to [electrical cables](Electrical_Cables.md).
+the thermal equivalent to [electrical cables](Electrical_Cables).
 When run in a series arrangement, copper thermal cables are great at
 transmitting power. When run in parallel they offer slight power
 dissipation. These facts should be taken into account when working with
@@ -43,4 +43,4 @@ nearly impervious to overheating.
 - Result: Copper_Thermal_Cable
 - Quantity: 1
 
-**Category:** [Category: Blocks](Category_Blocks.md)
+**Category:** [Category: Blocks](Category_Blocks)

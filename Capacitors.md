@@ -3,9 +3,9 @@ store a small amount of energy in an electrical field. Ideal capacitors
 do not dissipate their energy. The charge stored in a capacitor is known
 as capacitance.
 
-The unit for capacitance is the [farad](wikipedia:Farad.md). One farad
+The unit for capacitance is the [farad](wikipedia:Farad). One farad
 is equal to 1 joule per square volt, or 1
-[coulomb](wikipedia:Coulomb.md) per volt. This means that a capacitance
+[coulomb](wikipedia:Coulomb) per volt. This means that a capacitance
 of 1 farad at 1 volt can maintain a current of 1 amp for 1 second. The
 amount of energy stored in a capacitor can be calculated using the
 formula:

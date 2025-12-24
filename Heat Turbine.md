@@ -15,10 +15,10 @@ sides.\
 ## Producing Energy
 
 Energy production can be accomplished by putting a [Stone Heat
-Furnace](Stone_Heat_Furnace.md) on the red side, and a [Passive Thermal
-Dissipator](Thermal_Dissipator.md), [50v Active Thermal
-Dissipator](Thermal_Dissipator.md) or an [200V Active Thermal
-Dissipator](Thermal_Dissipator.md) on the blue side.
+Furnace](Stone_Heat_Furnace) on the red side, and a [Passive Thermal
+Dissipator](Thermal_Dissipator), [50v Active Thermal
+Dissipator](Thermal_Dissipator) or an [200V Active Thermal
+Dissipator](Thermal_Dissipator) on the blue side.
 
 The greater the difference in the temperature means that the more energy
 is produced, as proven by the pitch of the satisfying noise the engine
@@ -66,6 +66,6 @@ upgraded 200V helped you through the mid game, but now that\'s not
 enough. You need more. Sure you could chain a bunch of them, but that\'s
 proving to be more and more unrealistic. Eventually, it will be time to
 leave your turbines behind and generate power via
-[Generators](Generator.md).
+[Generators](Generator).
 
-**Category:** [Category: 50 Volts](Category_50_Volts.md) [Category: 200 Volts](Category_200_Volts.md)
+**Category:** [Category: 50 Volts](Category_50_Volts) [Category: 200 Volts](Category_200_Volts)

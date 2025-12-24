@@ -1,7 +1,7 @@
 Gas turbine takes power and converts it into mechanical power. You need
-to use [Generator](Generator.md) to convert mechanical power into
+to use [Generator](Generator) to convert mechanical power into
 electric power *Are you looking for a tutorial on [simple gas turbine
-control](simple_gas_turbine_control.md)?*
+control](simple_gas_turbine_control)?*
 
 
 **Block**
@@ -53,6 +53,6 @@ the Gas Turbine.
 
 ## See Also
 
-- [Steam turbine](Steam_turbine.md)
+- [Steam turbine](Steam_turbine)
 
-**Category:** [Category: Shaft Power](Category_Shaft_Power.md)
+**Category:** [Category: Shaft Power](Category_Shaft_Power)

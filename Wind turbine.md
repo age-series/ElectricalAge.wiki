@@ -10,7 +10,7 @@ stackable: Yes
 
 
 The **Wind Turbine** provides power of 160W at \~50v (Depending On Wind
-Power) Can be connected to other blocks via [Cable](Cable.md). It\'s one
+Power) Can be connected to other blocks via [Cable](Cable). It\'s one
 of the simplest forms of generating power
 
 ## Crafting
@@ -30,7 +30,7 @@ Iron Plate 1xElectrical Motor 1xMachine Block
 
 ![Connection.png](img/Connection.png) As you can see, Wind turbine
 only has a connector for power cables (50V) at it\'s back. For voltages
-higher than 50V, you can use a [Transformer](Transformer.md).
+higher than 50V, you can use a [Transformer](Transformer).
 ![Shape of a wind turbine](img/WindTurbineShape.png)
 
 ### Positioning

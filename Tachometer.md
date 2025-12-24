@@ -10,7 +10,7 @@ stackable: Yes
 
 
 The tachometer is an axle speed measurement tool. It outputs a voltage
-to a [Signal Cable](Signal_Cable.md) based on the configured low and
+to a [Signal Cable](Signal_Cable) based on the configured low and
 high speed input.
 
 ## GUI
@@ -59,6 +59,6 @@ Bottom: 400 rad/s
 
 ## See Also
 
-- [Steam turbine example](Steam_turbine_example.md)
+- [Steam turbine example](Steam_turbine_example)
 
-**Category:** [Category: Shaft Power](Category_Shaft_Power.md)
+**Category:** [Category: Shaft Power](Category_Shaft_Power)

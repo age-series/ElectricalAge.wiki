@@ -12,7 +12,7 @@ points.
 ## Usage
 
 To measure the voltage level you have to connect [Signal
-Cable](Signal_Cable.md) to Data Logger.\
+Cable](Signal_Cable) to Data Logger.\
 There is a couple of options in Data Logger menu. You can **Reset** a
 display, **Pause** or **Run** measurements or open **Configuration**
 options.\
@@ -49,7 +49,7 @@ loggers store 128 data points.
 
 ## See also
 
-- [Signal Cable](Signal_Cable.md)
-- [Signal Receiver](Signal_Receiver.md)
+- [Signal Cable](Signal_Cable)
+- [Signal Receiver](Signal_Receiver)
 
-**Category:** [Category: Blocks](Category_Blocks.md)
+**Category:** [Category: Blocks](Category_Blocks)

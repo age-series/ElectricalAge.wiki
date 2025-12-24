@@ -21,6 +21,6 @@ your game ,or\...\....
 
 ## See also
 
-- [wikipedia:NOT gate](wikipedia:NOT_gate.md)
+- [wikipedia:NOT gate](wikipedia:NOT_gate)
 
-**Category:** [Category: Digital chips](Category_Digital_chips.md)
+**Category:** [Category: Digital chips](Category_Digital_chips)

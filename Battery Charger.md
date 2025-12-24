@@ -9,24 +9,24 @@ poweredby: Varied Voltages
 
 The Battery Charger can be used to recharge electrical items. To power
 the device, you have to connect a 50v or 200v source to the charger with
-[electrical cables](Electrical_Cables.md).
+[electrical cables](Electrical_Cables).
 
 It can charge the following:
 
-- [Portable Battery](Portable_Battery.md)
-- [Portable Battery Pack](Portable_Battery.md)
-- [Portable Condensator](Portable_Condensator.md)
-- [Portable Condensator Pack](Portable_Condensator.md)
-- [Small Flashlight](Small_Flashlight.md),
+- [Portable Battery](Portable_Battery)
+- [Portable Battery Pack](Portable_Battery)
+- [Portable Condensator](Portable_Condensator)
+- [Portable Condensator Pack](Portable_Condensator)
+- [Small Flashlight](Small_Flashlight),
 - [Portable Electrical Mining
-  Drill](Portable_Electrical_Mining_Drill.md)
-- [Portable Electrical Axe](Portable_Electrical_Axe.md)
-- [X-Ray Scanner](X-Ray_Scanner.md)
-- [E-Coal Armour](E-Coal_Armour.md).
+  Drill](Portable_Electrical_Mining_Drill)
+- [Portable Electrical Axe](Portable_Electrical_Axe)
+- [X-Ray Scanner](X-Ray_Scanner)
+- [E-Coal Armour](E-Coal_Armour).
 
 To speed up charging process, you can use [machine
-boosters](Machine_Booster.md). The maximum number of [machine
-boosters](Machine_Booster.md) per device is 5.
+boosters](Machine_Booster). The maximum number of [machine
+boosters](Machine_Booster) per device is 5.
 
 ## Crafting and informations
 
@@ -80,10 +80,10 @@ boosters](Machine_Booster.md) per device is 5.
 
 ## See also
 
-- [Machine Booster](Machine_Booster.md)
-- [Portable Battery](Portable_Battery.md)
-- [Portable Condensator](Portable_Condensator.md)
-- [Electrical Source](Electrical_Source.md)
+- [Machine Booster](Machine_Booster)
+- [Portable Battery](Portable_Battery)
+- [Portable Condensator](Portable_Condensator)
+- [Electrical Source](Electrical_Source)
 
-**Category:** [Category: Blocks](Category_Blocks.md) [Category: 50 Volts](Category_50_Volts.md)
+**Category:** [Category: Blocks](Category_Blocks) [Category: 50 Volts](Category_50_Volts)
 Category:200 Volts

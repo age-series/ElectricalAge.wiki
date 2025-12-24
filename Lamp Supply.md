@@ -7,7 +7,7 @@ poweredby: Varied Voltages
 
 
 
-Lamp Supplies are used to provide power wirelessly to [lamps](Lamp.md).
+Lamp Supplies are used to provide power wirelessly to [lamps](Lamp).
 This means that cables don\'t have to be run all over just to get a nice
 room. Lamp supplies will connect to an infinite number of lamps, with
 the only limit being the voltage and current in the cable that supplies
@@ -65,5 +65,5 @@ the range to the lamps that can be supplied is 32 blocks, but you can
 extend the range by placing more cables into that slot, 1 additional
 cable extends the range by 1 block.
 
-**Category:** [Category: Blocks](Category_Blocks.md) [Category: 50 Volts](Category_50_Volts.md)
+**Category:** [Category: Blocks](Category_Blocks) [Category: 50 Volts](Category_50_Volts)
 Category:200 Volts

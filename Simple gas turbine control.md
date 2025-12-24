@@ -104,8 +104,8 @@ itself up to 4kW).
 
 ## See Also
 
-[Steam turbine example](Steam_turbine_example.md)
+[Steam turbine example](Steam_turbine_example)
 
-[Gas turbine](Gas_turbine.md)
+[Gas turbine](Gas_turbine)
 
-**Category:** [Category: Example](Category_Example.md)
+**Category:** [Category: Example](Category_Example)

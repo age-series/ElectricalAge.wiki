@@ -7,4 +7,4 @@ This means that gains between 0 and 10 are possible.
 
 ## See also
 
-- [wikipedia:Variable-gain_amplifier](wikipedia:Variable-gain_amplifier.md)
+- [wikipedia:Variable-gain_amplifier](wikipedia:Variable-gain_amplifier)

@@ -116,6 +116,6 @@ Cable resistance = 0.1Ω/m \* 1 meters of cable = 0.1Ω
     Total resistance = lamp resistance + cable resistance = (1.3kΩ + 0.1Ω) = 1.3kΩ
 
 To find the current we will have to apply Ohm\'s Law (see
-[Electricity](Electricity.md) for more information)
+[Electricity](Electricity) for more information)
 
     Current = Source voltage / Total resistance = 200V/1.3kΩ = 0.15 A

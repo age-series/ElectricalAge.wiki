@@ -26,4 +26,4 @@ The **Cheap Chip** is used in 35 different crafting recipes at the time
 of writing this page and is a very vital component of progression in
 Electrical Age.
 
-**Category:** [Category: Items](Category_Items.md)
+**Category:** [Category: Items](Category_Items)

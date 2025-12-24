@@ -9,7 +9,7 @@ poweredby: Stored Energy
  The X-ray Scanner is a very useful item. It assists
 you in finding ores and, in some situations, other blocks. This is very
 useful, especially for people who like to mine. But there is a \"small\"
-downside. The scanner runs on [batteries](Portable_Battery.md), and as
+downside. The scanner runs on [batteries](Portable_Battery), and as
 you (should) know, batteries don\'t last forever. So it is important
 that you keep atleast 1 Portable Battery Pack with you at all times if
 you\'re planing on using the scanner for a prolonged duration.
@@ -32,13 +32,13 @@ you\'re planing on using the scanner for a prolonged duration.
 
 It\'s quite simple really. To use it, you first need to make sure you
 have at least one of the following items that are charged to some
-degree: **[Portable Battery](Portable_Battery.md), [Portable Battery
-Pack](Portable_Battery.md), [Portable
-Condensator](Portable_Condensator.md), [Portable Condensator
-Pack](Portable_Condensator.md), [Portable Electrical Mining
-Drill](Portable_Electrical_Mining_Drill.md), [Portable Electrical
-Axe](Portable_Electrical_Axe.md), or [ECoal
-Helmet](ECoal_Helmet.md)/[Chestplate](ECoal_Chestplate.md)/[Leggings](ECoal_Leggings.md)/[Boots](ECoal_Boots.md).**
+degree: **[Portable Battery](Portable_Battery), [Portable Battery
+Pack](Portable_Battery), [Portable
+Condensator](Portable_Condensator), [Portable Condensator
+Pack](Portable_Condensator), [Portable Electrical Mining
+Drill](Portable_Electrical_Mining_Drill), [Portable Electrical
+Axe](Portable_Electrical_Axe), or [ECoal
+Helmet](ECoal_Helmet)/[Chestplate](ECoal_Chestplate)/[Leggings](ECoal_Leggings)/[Boots](ECoal_Boots).**
 Once you have at least one of those things, make sure both the X-Ray
 Scanner and whatever you are using to charge it is in your inventory (I
 recommend putting them both in your hotbar) then press C (It is
@@ -63,4 +63,4 @@ red and blue stuff.
 
 ![The screen becomes more cracked as you break blocks with it. Eventually, the screen will malfunction. If the scanner continues to be misused, the screen dies and the entire unit must be replaced.](img/BrokenScanner.png)
 
-**Category:** [Category: Tools](Category_Tools.md)
+**Category:** [Category: Tools](Category_Tools)

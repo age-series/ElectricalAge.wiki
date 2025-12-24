@@ -33,7 +33,7 @@ now connects with other wires whatever color they are, 1 means that wire
 now connects only with wires of same color.
 
 Also is used to craft **[Config Copy
-Tool](Config_Copy_Tool.md)** 
+Tool](Config_Copy_Tool)** 
 **Crafting Grid**
 
 | Slot 1 | Slot 2 | Slot 3 |

@@ -23,7 +23,7 @@ stackable: Yes(64)
 ## Usage
 
 The **Electrical Motor** is a crafting component used in the creation of
-machines such as the [Wind turbine](Wind_turbine.md) or [Water
-turbine](Water_turbine.md).
+machines such as the [Wind turbine](Wind_turbine) or [Water
+turbine](Water_turbine).
 
-**Category:** [Category: Items](Category_Items.md)
+**Category:** [Category: Items](Category_Items)

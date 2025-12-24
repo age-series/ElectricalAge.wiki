@@ -107,5 +107,5 @@ Higher power transmitters can set things on fire.
 
 
 
-**Category:** [Category: Blocks](Category_Blocks.md) [Category: 50 Volts](Category_50_Volts.md)
-Category:200 Volts **Category:** [Category: 800 Volts](Category_800_Volts.md)
+**Category:** [Category: Blocks](Category_Blocks) [Category: 50 Volts](Category_50_Volts)
+Category:200 Volts **Category:** [Category: 800 Volts](Category_800_Volts)

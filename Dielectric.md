@@ -1,10 +1,10 @@
 ## Obtaining
 
-Process sand through a [Compressor](Compressor.md)
+Process sand through a [Compressor](Compressor)
 
 ## Usage
 
 Can be used to craft:\
-[Capacitors](Capacitors.md)\
+[Capacitors](Capacitors)\
 [Oscillator\_(Chip)](Oscillator_(Chip).md)\
-[Lowpass_filter](Lowpass_filter.md)
+[Lowpass_filter](Lowpass_filter)

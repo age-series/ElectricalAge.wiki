@@ -6,7 +6,7 @@ poweredby: Any Voltage
 type: Single
 
 Hubs are used to route [electrical
-cables](Electrical_Cables.md) and [signal cables](Signal_Cable.md). By
+cables](Electrical_Cables) and [signal cables](Signal_Cable). By
 accessing the GUI the direction of the electricity flow can be chosen.
 This allows cables to be crossed, or to be put in line with other cables
 of different voltages.
@@ -41,4 +41,4 @@ Be careful when working around high voltage differences.
 
 ![Usage of hubs for routing multiple cables](img/Hub2.png)
 
-**Category:** [Category: Blocks](Category_Blocks.md)
+**Category:** [Category: Blocks](Category_Blocks)

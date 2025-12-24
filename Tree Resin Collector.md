@@ -8,7 +8,7 @@ type: Single
 stackable: Yes
 
 This is usually the first block that player will craft
-in Electrical Age. It\'s used for obtaining [Resin](Resin.md).
+in Electrical Age. It\'s used for obtaining [Resin](Resin).
 
 ## Obtaining
 
@@ -17,4 +17,4 @@ in Electrical Age. It\'s used for obtaining [Resin](Resin.md).
 ## Usage
 
 Just place it on any side of the wood block, it will accumulate
-[Resin](Resin.md) over time.
+[Resin](Resin) over time.

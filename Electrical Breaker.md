@@ -7,11 +7,11 @@ type: Single
 Electrical Breakers are used to prevent the
 overloading, and consequently exploding, of cables. They are useful in
 high-risk power situations, and can be particularly useful directly
-after a set of [turbines](Turbine.md) to prevent too much power from
+after a set of [turbines](Turbine) to prevent too much power from
 being drawn into the network. Due to the fact they require an
-[overvoltage protection chip](Overvoltage_Protection_Chip.md), an
-[overheating protection chip](Overheating_Protection_Chip.md), and a
-[high voltage relay](Relay.md), they are somewhat expensive to make.
+[overvoltage protection chip](Overvoltage_Protection_Chip), an
+[overheating protection chip](Overheating_Protection_Chip), and a
+[high voltage relay](Relay), they are somewhat expensive to make.
 
 ## Crafting
 
@@ -34,7 +34,7 @@ the breaker will trip and cut off the connection. The breaker also
 allows the setting of a voltage range. If the voltage on the cable
 reaches either limit, the breaker will also trip. The breaker\'s GUI
 includes a manual button to turn the breaker on or off, similar to a
-[switch](Switch.md) Note that turning the breaker on while the cable
+[switch](Switch) Note that turning the breaker on while the cable
 connected to the breaker is outside the set operating limits will cause
 the breaker to trip again, preventing accidental explosions. Also, the
 cable slot in the GUI is for the breaker\'s internal use. This does not
@@ -47,4 +47,4 @@ are fine. This also means that the internal cable is susceptible to
 overvoltage explosions if the wrong cable is used or the breaker is set
 incorrectly.
 
-**Category:** [Category: Blocks](Category_Blocks.md)
+**Category:** [Category: Blocks](Category_Blocks)

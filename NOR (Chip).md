@@ -15,4 +15,4 @@ Play with the 3 buttons to see the function of the NOR gate. You will
 see that the output is only 1 (high) if all 3 inputs are 0 (low), in any
 other case the output will be 0 (low).
 
-**Category:** [Category: Digital chips](Category_Digital_chips.md)
+**Category:** [Category: Digital chips](Category_Digital_chips)

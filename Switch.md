@@ -63,17 +63,17 @@ Switch**
 
 ## Usage
 
-Simply place the Switch as you will normaly place [Cables](Cable.md).
+Simply place the Switch as you will normaly place [Cables](Cable).
 Right-click them to turn it on, rightclick again to turn off
 
 ## Nominals and Maximums
 
 Same as cables they were made of, Both having limits. Refer to
-[Cable](Cable.md)
+[Cable](Cable)
 
 ## Technical
 
 All four variants of Swithes Can break an electric circuit, interupting
 the current. &AdIO&
 
-**Category:** [Category: Blocks](Category_Blocks.md)
+**Category:** [Category: Blocks](Category_Blocks)

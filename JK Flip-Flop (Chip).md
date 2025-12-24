@@ -22,4 +22,4 @@ be used with 2 or 3 inputs in the exact same way.
 Play with the 2 switches and the button to get an understanding how the
 JK flip-flop actually works.
 
-**Category:** [Category: Digital chips](Category_Digital_chips.md)
+**Category:** [Category: Digital chips](Category_Digital_chips)

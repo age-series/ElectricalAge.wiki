@@ -4,7 +4,7 @@ itemname: Combustion-Chamber
 renewable: No
 
 Combustion Chamber is an upgrade for [Stone Heat
-Furnace](Stone_Heat_Furnace.md).
+Furnace](Stone_Heat_Furnace).
 
 It improves heat up speed of the furnace.
 
@@ -28,5 +28,5 @@ It improves heat up speed of the furnace.
 
 ![Stone Heat Furnace interface, Combustion Chamber slot marked as D](img/Stone_Heat_Furnace_Interface.png)
 One Combustion Chamber is needed for a [Stone Heat
-Furnace](Stone_Heat_Furnace.md) to work. A second one improves the
+Furnace](Stone_Heat_Furnace) to work. A second one improves the
 efficiency.

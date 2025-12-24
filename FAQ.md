@@ -39,7 +39,7 @@ turbine](https://wiki.electrical-age.net/index.php?title=Gas_turbine#Accepted_Fu
 
 ### Where can I see a big power network in action?
 
-Check the [Examples](Examples.md) page for curated builds, including
+Check the [Examples](Examples) page for curated builds, including
 full-scale generation, storage, and distribution setups you can adapt
 to your world.
 

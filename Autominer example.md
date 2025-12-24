@@ -1,10 +1,10 @@
 ## Start with a 200V power unit
 
-From the **[200V example build](200V_example_build.md)**, we know how to
+From the **[200V example build](200V_example_build)**, we know how to
 make a 200V power unit.
 
 For this example, you could hook up to an existing 200V line, or make a
-new power unit specially for the [Autominer](Autominer.md).
+new power unit specially for the [Autominer](Autominer).
 
 There are even better ways to get power to an autominer, but those are
 outside the scope of this example.
@@ -18,11 +18,11 @@ We can use a transformer to transform 200V up to 800V.
 keep an eye on where the green square and yellow square are in the world
 in our case yellow is on the 200V side, and green on the 800V side.
 
-- Place 4 [High Voltage Cables](High_Voltage_Cable.md) in the green
+- Place 4 [High Voltage Cables](High_Voltage_Cable) in the green
   side.
-- Place 1 [Medium Voltage Cable](Medium_Voltage_Cable.md) in the yellow
+- Place 1 [Medium Voltage Cable](Medium_Voltage_Cable) in the yellow
   side.
-- Place a [Ferromagnetic Core](Ferromagnetic_Core.md) of any kind in the
+- Place a [Ferromagnetic Core](Ferromagnetic_Core) of any kind in the
   middle slot.
 
 Now the transformer will transform at a ratio of 1:4 . (and 200\*4=800)
@@ -45,9 +45,9 @@ is quite comparable. In comparison: it comes pre-configured for the most
 common use case; it\'s cheaper; and it is typically somewhat slower.)*
 ![Example_autominer_4.png](img/Example_autominer_4.png)
 
-- Place an [Electrical Drill](Electrical_Drill.md) (any kind) in the
+- Place an [Electrical Drill](Electrical_Drill) (any kind) in the
   left slot (top right)
-- Place a stack of [Mining Pipe](Mining_Pipe.md) in the right slot (top
+- Place a stack of [Mining Pipe](Mining_Pipe) in the right slot (top
   right)
 - Leave silk touch off. In this configuration you may not have enough
   power to use that.
@@ -61,7 +61,7 @@ common use case; it\'s cheaper; and it is typically somewhat slower.)*
 
 ## Breaker (Optional)
 
-Use [Breakers](Breaker.md) early and often. They will check for overvolt
+Use [Breakers](Breaker) early and often. They will check for overvolt
 and overheat conditions and hopefully switch off the line before
 anything really bad happens.
 
@@ -93,6 +93,6 @@ Overhead view:
 
 ## Where to next?
 
-See **[Examples](Examples.md)** for other ideas on what to do
+See **[Examples](Examples)** for other ideas on what to do
 
-**Category:** [Category: Example](Category_Example.md)
+**Category:** [Category: Example](Category_Example)

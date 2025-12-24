@@ -70,4 +70,4 @@ Silk touch mode takes 3x as much energy and 2x as much time to complete
 drilling operations, but results in items that are as though they had
 been gathered from a silk touch pickaxe.
 
-**Category:** [Category: Blocks](Category_Blocks.md)
+**Category:** [Category: Blocks](Category_Blocks)

@@ -48,12 +48,12 @@ left, and produces the plate on the right. The ratio is configurable,
 and defaults to 1 item per plate. Regardless of the ratio, all
 operations take 10kJ of energy.
 
-- [Copper Ingot](Copper_Ingot.md) into [Copper Plate](Copper_Plate.md);
-- [Lead Ingot](Lead_Ingot.md) into [Lead Plate](Lead_Plate.md);
-- [Silicon Ingot](Silicon_Ingot.md) into [Silicon
-  Plate](Silicon_Plate.md);
-- [Alloy Ingot](Alloy_Ingot.md) into [Alloy Plate](Alloy_Plate.md);
-- [Iron Ingot](Iron_Ingot.md) into [Iron Plate](Iron_Plate.md); and
-- [Gold Ingot](Gold_Ingot.md) into [Gold Plate](Gold_Plate.md).
+- [Copper Ingot](Copper_Ingot) into [Copper Plate](Copper_Plate);
+- [Lead Ingot](Lead_Ingot) into [Lead Plate](Lead_Plate);
+- [Silicon Ingot](Silicon_Ingot) into [Silicon
+  Plate](Silicon_Plate);
+- [Alloy Ingot](Alloy_Ingot) into [Alloy Plate](Alloy_Plate);
+- [Iron Ingot](Iron_Ingot) into [Iron Plate](Iron_Plate); and
+- [Gold Ingot](Gold_Ingot) into [Gold Plate](Gold_Plate).
 
-**Category:** [Category: 50 Volts](Category_50_Volts.md) [Category: 200 Volts](Category_200_Volts.md)
+**Category:** [Category: 50 Volts](Category_50_Volts) [Category: 200 Volts](Category_200_Volts)

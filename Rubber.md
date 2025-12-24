@@ -5,16 +5,16 @@ renewable: No
 
 Rubber is one the most basic items and it\'s required
 for any crafting because it\'s the main item required for crafting
-[Electrical Cables](Electrical_Cables.md).
+[Electrical Cables](Electrical_Cables).
 
 ## Obtaining
 
-Rubber can be obtained by smelting [Resin](Resin.md).
+Rubber can be obtained by smelting [Resin](Resin).
 
 +----------------------------------------------------------------------------------------------+
 | ![Smelting-Resin-in-Electrical-Furnace.png](img/Smelting-Resin-in-Electrical-Furnace.png) |
 +----------------------------------------------------------------------------------------------+
-| [Resin](Resin.md) being smelted in an [Electrical Furnace](Electrical_Furnace.md)            |
+| [Resin](Resin) being smelted in an [Electrical Furnace](Electrical_Furnace)            |
 +----------------------------------------------------------------------------------------------+
 
 ## Usage

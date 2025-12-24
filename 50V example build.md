@@ -6,28 +6,28 @@ order to progress ingame.
 
 ## Setup
 
-A [50V Heat Turbine](50V_Heat_Turbine.md) generates power by exploiting
+A [50V Heat Turbine](50V_Heat_Turbine) generates power by exploiting
 the temperature difference between a hot and a cold side. The hot side
 is marked with a red square and the cold side with a blue one.
 
-We can use a [Stone Heat Furnace](Stone_Heat_Furnace.md) to apply heat
-to one side and a few [Small Thermal Dissipators](Thermal_Dissipator.md)
+We can use a [Stone Heat Furnace](Stone_Heat_Furnace) to apply heat
+to one side and a few [Small Thermal Dissipators](Thermal_Dissipator)
 to cool the other one down.
 
 ![Example_50V_1.png](img/Example_50V_1.png)
 
 ![Stone Heat Furnace interface](img/Stone_Heat_Furnace_Interface.png)
-Up to two [Combustion Chamber](Combustion_Chamber.md) upgrades can be
-placed inside a [50V Heat Turbine](50V_Heat_Turbine.md), to improve
+Up to two [Combustion Chamber](Combustion_Chamber) upgrades can be
+placed inside a [50V Heat Turbine](50V_Heat_Turbine), to improve
 it\'s efficiency. Valid fuels are the same as for the vanilla furnace.
 
 In this example we\'ll use charcoal, since it\'s a very common solid
 fuel.
 
 After setting the furnace up, we connect a [50V
-Macerator](50V_Macerator.md) using [Low Voltage
-Cable](Low_Voltage_Cable.md) to the [50V Heat
-Turbine](50V_Heat_Turbine.md).
+Macerator](50V_Macerator) using [Low Voltage
+Cable](Low_Voltage_Cable) to the [50V Heat
+Turbine](50V_Heat_Turbine).
 
 ![Example_50V_3.png](img/Example_50V_3.png)
 
@@ -39,12 +39,12 @@ the green area, by using a control gauge next to the heat furnace.\
 If you do this by hand, then it can take quite some work! Move to the
 next section for the automatic way.
 
-For this example, we will use a [50V Macerator](50V_Macerator.md), but
+For this example, we will use a [50V Macerator](50V_Macerator), but
 the process is the same for all other machines.
 
 Since the voltage drops, when the Macerator is under a load, you\'ll
 need to increase the heat production of the [50V Heat
-Turbine](50V_Heat_Turbine.md), to counteract it.\
+Turbine](50V_Heat_Turbine), to counteract it.\
 After you remove the load, the furnace will generate too much heat and
 it might explode.\
 So, you will need to decrease the heat.
@@ -59,7 +59,7 @@ optimal rate.
 ![Stone Heat Furnace with analogic control](img/Stone-Heat-Furnace-with-Analogic-Control.png)
 
 Instead of controlling the temperature by hand, you can use an [Analogic
-Regulator](Analogic_Regulator.md) to keep it steady.
+Regulator](Analogic_Regulator) to keep it steady.
 
 Use the Temperature gauge to set what temperature you want. 250-300
 degrees corresponds to roughly 50V in our case. The Analogic regulator
@@ -72,15 +72,15 @@ possible to the desired temperature (called \"set point\").
 Alternately, we can control the furnace by directly measuring the
 voltage on the line and adjusting temperature automatically.
 
-1.  Right click on the [Electrical Probe](Electrical_Probe.md) and set
+1.  Right click on the [Electrical Probe](Electrical_Probe) and set
     measurement to **Voltage** (default)
 2.  In the first input field (100% output) set the value to `50`
 3.  In the second input field (0% output) set the value to `55`
-4.  Place a single [Low Voltage Cable](Low_Voltage_Cable.md) in the
+4.  Place a single [Low Voltage Cable](Low_Voltage_Cable) in the
     bottom right corner of the probe interface (so that it connects with
     the rest of the wire)
 5.  Connect the probe to the furnace using a [Signal
-    Cable](Signal_Cable.md)
+    Cable](Signal_Cable)
 6.  Set the Heat furnace to accept External Control (click once on the
     button labeled Internal Control)
 
@@ -114,23 +114,23 @@ tutorials.
 
 These are, from left to right:
 
-- [50V Magnetizer](50V_Magnetizer.md)
-- [50V Compressor](50V_Compressor.md)
-- [50V Plate Machine](50V_Plate_Machine.md)
-- [50V Macerator](50V_Macerator.md)
+- [50V Magnetizer](50V_Magnetizer)
+- [50V Compressor](50V_Compressor)
+- [50V Plate Machine](50V_Plate_Machine)
+- [50V Macerator](50V_Macerator)
 
-You can consider adding [Machine Boosters](Machine_Booster.md) to make
+You can consider adding [Machine Boosters](Machine_Booster) to make
 your machines faster, but be careful not to draw too much power though!
 
 ## Where to go next
 
 In theory, you should be able to make parts for any of the other
-**[Examples](Examples.md)**. At 50V that is going to take some time
+**[Examples](Examples)**. At 50V that is going to take some time
 though.
 
-After you make enough [Alloy Plates](Alloy_Plates.md), [Advanced
-Motors](Advanced_Motors.md) and [Advanced Machine
-Blocks](Advanced_Machine_Blocks.md), you can move on to **[200V example
-build](200V_example_build.md)**.
+After you make enough [Alloy Plates](Alloy_Plates), [Advanced
+Motors](Advanced_Motors) and [Advanced Machine
+Blocks](Advanced_Machine_Blocks), you can move on to **[200V example
+build](200V_example_build)**.
 
-**Category:** [Category: Example](Category_Example.md)
+**Category:** [Category: Example](Category_Example)

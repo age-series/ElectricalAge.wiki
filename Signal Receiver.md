@@ -7,8 +7,8 @@ type: Single
 
 Remote Signal Receiver is used to receive wireless
 electrical signal transmitted by [Signal
-Transmitter](Signal_Transmitter.md) or [Wireless
-Button](Wireless_Button.md). To proper work you need to set specified
+Transmitter](Signal_Transmitter) or [Wireless
+Button](Wireless_Button). To proper work you need to set specified
 channel which the Receiver will work on.\
 Signal Receiver has indicator light which determines connection status.
 
@@ -28,7 +28,7 @@ modes - biggest value, smallest value or toggle.
 When you use multiple wireless signal sources which have different
 signal values, the receiver set in this mode will receive only the
 biggest one.\
-In this example both [Signal Transmitters](Signal_Transmitter.md) are
+In this example both [Signal Transmitters](Signal_Transmitter) are
 working on the same channel.\
 Receiver **A** is set in **Biggest value** mode and it\'s receiving 75%
 signal.\
@@ -56,9 +56,9 @@ It works as shown in example above.
 
 In this mode the receiver will react as a switch. To switch it\'s state
 you have to deliver only short pulse of signal from, for example,
-[Wireless Button](Wireless_Button.md).\
-You can use this mode to control one [Relay](Relay.md) by multiple
-[Wireless Buttons](Wireless_Button.md).
+[Wireless Button](Wireless_Button).\
+You can use this mode to control one [Relay](Relay) by multiple
+[Wireless Buttons](Wireless_Button).
 
 ## Crafting
 
@@ -76,8 +76,8 @@ You can use this mode to control one [Relay](Relay.md) by multiple
 
 ## See also
 
-- [Signal Cable](Signal_Cable.md)
-- [Signal Repeater](Signal_Repeater.md)
-- [Signal Transmitter](Signal_Transmitter.md)
+- [Signal Cable](Signal_Cable)
+- [Signal Repeater](Signal_Repeater)
+- [Signal Transmitter](Signal_Transmitter)
 
-**Category:** [Category: Blocks](Category_Blocks.md) [Category: Signal](Category_Signal.md)
+**Category:** [Category: Blocks](Category_Blocks) [Category: Signal](Category_Signal)

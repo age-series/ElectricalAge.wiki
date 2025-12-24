@@ -29,7 +29,7 @@ The sensor works only with sunlight. It provides 50V (100%) at noon and
 
 ## See also
 
-- [Light Sensor](Light_Sensor.md)
-- [Signal Cable](Signal_Cable.md)
+- [Light Sensor](Light_Sensor)
+- [Signal Cable](Signal_Cable)
 
-**Category:** [Category: Blocks](Category_Blocks.md)
+**Category:** [Category: Blocks](Category_Blocks)

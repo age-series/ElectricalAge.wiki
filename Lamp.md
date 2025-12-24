@@ -7,15 +7,15 @@ poweredby: Varied Voltages
 
 Lamps are used to provide light. They come in numerous
 shapes and sizes, and can be powered directly by a cable or by a [lamp
-supply](Lamp_Supply.md). These options can be configured by
+supply](Lamp_Supply). These options can be configured by
 right-clicking the lamp to open its GUI. Lamps require an internal cable
 like most components, which means they can explode if wired incorrectly.
 Each type of lamp has a specific spot distance. This is basically is a
 measure of how far the lamp can project light from its origin. If the
 lamp faces a block that\'s closer than its spot distance, it will
 reflect some of the light back onto itself. Lamps require a [light
-bulb](Light_Bulb.md) and a compatible [electrical
-cable](Electrical_Cables.md) to work.
+bulb](Light_Bulb) and a compatible [electrical
+cable](Electrical_Cables) to work.
 
 ## Crafting and placement
 
@@ -198,8 +198,8 @@ for tall rooms.
 
 ## See also
 
-- [Lamp Supply](Lamp_Supply.md)
-- [Light Bulb](Light_Bulb.md)
+- [Lamp Supply](Lamp_Supply)
+- [Light Bulb](Light_Bulb)
 
-**Category:** [Category: Blocks](Category_Blocks.md) [Category: 50 Volts](Category_50_Volts.md)
+**Category:** [Category: Blocks](Category_Blocks) [Category: 50 Volts](Category_50_Volts)
 Category:200 Volts

@@ -15,4 +15,4 @@ to comparator function.
 
 ## See also
 
-- [wikipedia:Operational_amplifier](wikipedia:Operational_amplifier.md)
+- [wikipedia:Operational_amplifier](wikipedia:Operational_amplifier)

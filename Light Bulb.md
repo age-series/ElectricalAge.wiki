@@ -7,7 +7,7 @@ poweredby: Varied Voltages
 
 
 Light bulbs convert electrical energy into light. They are placed inside
-[Lamps](Lamp.md) in order to work. There are few types of light bulbs
+[Lamps](Lamp) in order to work. There are few types of light bulbs
 which have different purposes and degrees of efficiency.
 
 ## Crafting and informations
@@ -290,7 +290,7 @@ which have different purposes and degrees of efficiency.
 
 ## See also
 
-- [Lamp](Lamp.md)
-- [Electrical Cables](Electrical_Cables.md)
+- [Lamp](Lamp)
+- [Electrical Cables](Electrical_Cables)
 
-**Category:** [Category: Items](Category_Items.md)
+**Category:** [Category: Items](Category_Items)

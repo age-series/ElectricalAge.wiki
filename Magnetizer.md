@@ -14,8 +14,8 @@ power: 400
 
 
 
-The [magnetizer](magnetizer.md) is a [machine](machine.md) that turns
-ferrous items into [magnets](magnet.md).
+The [magnetizer](magnetizer) is a [machine](machine) that turns
+ferrous items into [magnets](magnet).
 
 # Crafting
 
@@ -46,22 +46,22 @@ ferrous items into [magnets](magnet.md).
 
 The magnetizer can:
 
-- Turn two iron ingots into a [Basic Magnet](Basic_Magnet.md) with 5kJ
+- Turn two iron ingots into a [Basic Magnet](Basic_Magnet) with 5kJ
   of energy; and
-- Turn two [Alloy Ingots](Alloy_Ingot.md) into an [Advanced
-  Magnet](Advanced_Magnet.md) with 15kJ.
+- Turn two [Alloy Ingots](Alloy_Ingot) into an [Advanced
+  Magnet](Advanced_Magnet) with 15kJ.
 
-The [Basic Magnet](Basic_Magnet.md) is presently unused.
+The [Basic Magnet](Basic_Magnet) is presently unused.
 
 # Power usage
 
 When not upgraded, the 50V/200V magnetizers have an internal resistance
 of 12.5 Ohms and 100 Ohms respectively, drawing 4 and 2 Amperes
-respectively. With the capacity of [low](Low_Voltage_Cable.md) and
-[medium](Medium_Voltage_Cable.md) voltage cables, it is safe to put only
+respectively. With the capacity of [low](Low_Voltage_Cable) and
+[medium](Medium_Voltage_Cable) voltage cables, it is safe to put only
 up to 5 magnetizers on an otherwise-unoccupied circuit.
 
-Note that [Machine Boosters](Machine_Booster.md) will affect the current
+Note that [Machine Boosters](Machine_Booster) will affect the current
 draw. 
 > TODO: Describe the effect of machine boosters on power.
 

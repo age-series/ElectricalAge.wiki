@@ -5,12 +5,12 @@ renewable: Yes
 
  A Portable Capacitor can storage electrical energy
 and can be used in small portable devices such as [Digital
-Watch](Digital_Watch.md) or to charge up [X-Ray
-Scanner](X-Ray_Scanner.md).\
+Watch](Digital_Watch) or to charge up [X-Ray
+Scanner](X-Ray_Scanner).\
 To provide more energy you can use Portable Capacitor Pack. In contrast
-to [Portable Battery](Portable_Battery.md), capacitors can store less
+to [Portable Battery](Portable_Battery), capacitors can store less
 energy but it can provide more energy in one time.\
-It can be charged in [Battery Charger](Battery_Charger.md).
+It can be charged in [Battery Charger](Battery_Charger).
 
 ## Crafting and informations
 
@@ -52,7 +52,7 @@ It can be charged in [Battery Charger](Battery_Charger.md).
 
 ## See also
 
-- [Portable Battery](Portable_Battery.md)
-- [Battery Charger](Battery_Charger.md)
+- [Portable Battery](Portable_Battery)
+- [Battery Charger](Battery_Charger)
 
-**Category:** [Category: Items](Category_Items.md)
+**Category:** [Category: Items](Category_Items)

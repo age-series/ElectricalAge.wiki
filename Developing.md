@@ -99,7 +99,7 @@ From the root of your repository, you should see:
   details.
 - `src`: The all-important source code directory. If you\'re modifying
   the code or assets, this is where you\'ll spend most of your time.
-  Check out the [codebase](codebase.md) for a tour of what exists in and
+  Check out the [codebase](codebase) for a tour of what exists in and
   below here.
 - `libs`: Some JAR files that represent linked libraries. As of this
   writing, this includes the Apache Commons math libraries, as well as
@@ -125,7 +125,7 @@ more directories, which you *do not* need to keep track of in Git:
 # Next Steps
 
 Assuming you\'ve gotten a running copy, and you\'re looking to develop,
-you should continue with a tour of the [codebase](codebase.md).
+you should continue with a tour of the [codebase](codebase).
 
 If you want to give out a copy of your work to your friends, run Gradle
 as above, but with `jar` instead of `runClient`. The output, under the

@@ -13,29 +13,29 @@ But, this is great for your basic setup.
 
 - 1.2 buckets per second (or 80mB/t - Gold BuildCraft Fluid Pipe for
   example) of Steam - I tend to use Railcraft steam
-- 1x [Steam Turbine](Steam_turbine.md)
-- 1x [Generator](Generator.md)
-- 1x [Signal Trimmer](Signal_trimmer.md)
-- 96+ [Coal Dust](Coal_Dust.md) - used to configure Rheostats
+- 1x [Steam Turbine](Steam_turbine)
+- 1x [Generator](Generator)
+- 1x [Signal Trimmer](Signal_trimmer)
+- 96+ [Coal Dust](Coal_Dust) - used to configure Rheostats
   resistance. (One can reduce this requirement a little bit by using
   more signal trimmers on the signal lines for the rheostats, it saves a
   few dust)
-- 1x [Tachometer](Tachometer.md)
-- 1x [Signal Cable](Signal_Cable.md)
-- 1x [Very High Voltage Relay](Very_High_Voltage_Relay.md)
-- 2x [Large Rheostat](Large_Rheostat.md) (the one with a heat sink)
-- 4+ Small Passive [Thermal_Dissipator](Thermal_Dissipator.md) - or
+- 1x [Tachometer](Tachometer)
+- 1x [Signal Cable](Signal_Cable)
+- 1x [Very High Voltage Relay](Very_High_Voltage_Relay)
+- 2x [Large Rheostat](Large_Rheostat) (the one with a heat sink)
+- 4+ Small Passive [Thermal_Dissipator](Thermal_Dissipator) - or
   better. You don\'t need as many of these if you have active
   dissipation
-- 1x [Ground Cable](Ground_Cable.md)
+- 1x [Ground Cable](Ground_Cable)
 
 ### Also recommended
 
 - Some Very High Voltage Wire (at least 12 probably)
 - Circuit Breaker (two or more best, one at the inflow, and one at the
   output)
-- Enough [DC/DC converters](Transformer.md) and respective cables and
-  [cores](Ferromagnetic_Core.md) for them to reach the desired voltage
+- Enough [DC/DC converters](Transformer) and respective cables and
+  [cores](Ferromagnetic_Core) for them to reach the desired voltage
 - Electrical Probes and loggers (for watching your power over time)
 - Somewhere to dump all of this power (but not essential)
 
@@ -105,7 +105,7 @@ It also prevents over-current draw on the cable.
 In this case, our power gets dumped into a transformer to convert to
 800v, and then a 800v energy converter, which fills an RF storage unit.
 
-See below for the [Transformer](Transformer.md) configuration.
+See below for the [Transformer](Transformer) configuration.
 Intuitively, the VHV cable side (the green side in this case) connects
 to the VHV cables on the ground (also marked on the green side), as seen
 in the overview. The same goes for the orange cables - they are both
@@ -229,4 +229,4 @@ situations when the system has been converted to PID.
 
 ( todo: make one )
 
-[category:Example](category:Example.md)
+[category:Example](category:Example)

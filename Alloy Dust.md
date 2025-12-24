@@ -1,5 +1,5 @@
-[Alloy Dust](Alloy_Dust.md) is used to craft [Alloy
-Ingots](Alloy_Ingot.md).
+[Alloy Dust](Alloy_Dust) is used to craft [Alloy
+Ingots](Alloy_Ingot).
 
 # Crafting
 

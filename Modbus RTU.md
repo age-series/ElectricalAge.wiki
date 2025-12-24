@@ -1,6 +1,6 @@
 The Modbus RTU is an entity that allows your real life electrical
 monitoring equipment to communicate with your in game circuits via the
-[Modbus](wikipedia:Modbus.md) protocol.
+[Modbus](wikipedia:Modbus) protocol.
 
 It is necessary to enable it in the config before you can use it. The
 game will warn you if it is not enabled in the configuration file.

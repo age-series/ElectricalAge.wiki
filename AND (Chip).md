@@ -13,4 +13,4 @@ see that the output is only 1 (high) if all 3 inputs are 1 (high).
 
 ![And_gate_alle_3.png](img/And_gate_alle_3.png)
 
-**Category:** [Category: Digital chips](Category_Digital_chips.md)
+**Category:** [Category: Digital chips](Category_Digital_chips)

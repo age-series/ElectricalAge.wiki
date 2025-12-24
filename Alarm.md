@@ -43,4 +43,4 @@ with a value greater than 25 to activate it.
 The **Nuclear Alarm** creates a mechanical air-raid siren type sound
 while the **Standard Alarm** generates an ascending tone.
 
-**Category:** [Category: Blocks](Category_Blocks.md) [Category: Signal](Category_Signal.md)
+**Category:** [Category: Blocks](Category_Blocks) [Category: Signal](Category_Signal)

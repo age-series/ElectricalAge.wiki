@@ -157,4 +157,4 @@ storage and will behave exactly like a capacitor would. Battery life
 will not drop below 10%, so if you won\'t need to replace them if
 they\'re still functioning appropriately.
 
-**Category:** [Category: Blocks](Category_Blocks.md)
+**Category:** [Category: Blocks](Category_Blocks)

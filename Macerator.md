@@ -14,7 +14,7 @@ power: 400
 
 
 
-The macerator is a [machine](machine.md) that grinds things.
+The macerator is a [machine](machine) that grinds things.
 
 # Crafting
 
@@ -50,8 +50,8 @@ very early game!
 
 Additionally:
 
-- Macerating sand yields one [silicon dust](Silicon_Dust.md) per block.
-- Macerating coal yields two [coal dust](Coal_Dust.md) per block.
+- Macerating sand yields one [silicon dust](Silicon_Dust) per block.
+- Macerating coal yields two [coal dust](Coal_Dust) per block.
 - Macerating cobblestone yields one gravel per block.
 - Macerating gravel yields one flint per block.
 - Macerating dirt yields one sand per block.
@@ -60,13 +60,13 @@ Additionally:
 
 When not upgraded, the 50V/200V macerators have an internal resistance
 of 12.5 Ohms and 100 Ohms respectively, drawing 4 and 2 Amperes
-respectively. With the capacity of [low](Low_Voltage_Cable.md) and
-[medium](Medium_Voltage_Cable.md) voltage cables, it is safe to put only
+respectively. With the capacity of [low](Low_Voltage_Cable) and
+[medium](Medium_Voltage_Cable) voltage cables, it is safe to put only
 up to 5 macerators on an otherwise-unoccupied circuit.
 
-You can use a [Machine Booster](Machine_Booster.md) to speed up the
+You can use a [Machine Booster](Machine_Booster) to speed up the
 **Macerator**, but this will come at the cost of increased power usage.
 Details about power usage and machine boosters can be found in the
-[Machine Booster](Machine_Booster.md) page.
+[Machine Booster](Machine_Booster) page.
 
-**Category:** [Category: 50 Volts](Category_50_Volts.md) [Category: 200 Volts](Category_200_Volts.md)
+**Category:** [Category: 50 Volts](Category_50_Volts) [Category: 200 Volts](Category_200_Volts)

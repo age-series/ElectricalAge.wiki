@@ -10,14 +10,14 @@ based on different things.
 
 ## Types of sensors
 
-- [Light Sensor](Light_Sensor.md) Detects Light
-- [Daylight Sensor](Daylight_Sensor.md) Detects only natural light (made
-  by sun). Torches or [Lamps](Lamp.md) won\'t work.
-- [Weather Sensor](Weather_Sensor.md) Detects Weather
-- [Anemometer Sensor](Anemometer_Sensor.md) Detects wind speed
-- [Entity Sensor](Entity_Sensor.md) Detects entity movement
-- [Fire Detector](Fire_Detector.md) Detects Fire
+- [Light Sensor](Light_Sensor) Detects Light
+- [Daylight Sensor](Daylight_Sensor) Detects only natural light (made
+  by sun). Torches or [Lamps](Lamp) won\'t work.
+- [Weather Sensor](Weather_Sensor) Detects Weather
+- [Anemometer Sensor](Anemometer_Sensor) Detects wind speed
+- [Entity Sensor](Entity_Sensor) Detects entity movement
+- [Fire Detector](Fire_Detector) Detects Fire
 
 ## See Also
 
-[Signal Cable](Signal_Cable.md)
+[Signal Cable](Signal_Cable)

@@ -3,5 +3,5 @@ which\'s frequency can be controlled by the analog input of the chip.
 
 ## See also
 
-- [wikipedia:Voltage-controlled_oscillator](wikipedia:Voltage-controlled_oscillator.md)
-- [wikipedia:Sine_wave](wikipedia:Sine_wave.md)
+- [wikipedia:Voltage-controlled_oscillator](wikipedia:Voltage-controlled_oscillator)
+- [wikipedia:Sine_wave](wikipedia:Sine_wave)

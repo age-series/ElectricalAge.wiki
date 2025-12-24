@@ -101,7 +101,7 @@ connect, unless that border is occluded by another solid block (similar
 to redstone placement mechanics). Note that some blocks, especially
 small cables/pipes/etc., added by other mods, can be \"solid\" and
 occlude cables. Cables can be forced to not connect by either painting
-them with a [colored brush](Brush.md) or using a [hub](Hub.md).
+them with a [colored brush](Brush) or using a [hub](Hub).
 
 Cables have no physbox and can be freely moved through by other
 entities, including players\--you can put them inside of 1x2 hallways,
@@ -109,23 +109,23 @@ for example.
 
 When wrenched, a cable does one of two things:
 
-- If you\'re using the [Wrench](Wrench.md) keybind (default C) and right
+- If you\'re using the [Wrench](Wrench) keybind (default C) and right
   clicking with a solid block, it will \"cover\" the wiring by making
   the whole block look like the one you have in hand. Doing so does
   *not* consume any blocks from the stack you\'re holding; likewise, you
   don\'t get a drop when you destroy it. Covering the wire causes it to
   become effectively inaccessible, so you have to break and replace it
   to access or configure it again.
-- If you\'re using the [Wrench](Wrench.md) directly, or holding the key
+- If you\'re using the [Wrench](Wrench) directly, or holding the key
   with an empty hand on an uncovered wire, you will change the \"color
   care\". This is a bit in the connectivity mask (set by default) that
-  causes differently-colored wires (using the [Brush](Brush.md)) to
+  causes differently-colored wires (using the [Brush](Brush)) to
   *not* connect to each other. By unsetting it (setting it to 0), you
   can connect different-color wire together. Note that this is a
   per-element (per wire-item) config, and you can\'t control exactly
   *which* neighbors it connects to in this way\--it\'s either
   everything, or only the same color. If you need more configurability,
-  try using a [Hub](Hub.md).
+  try using a [Hub](Hub).
 
 ## Nominals and Maximums
 
@@ -140,7 +140,7 @@ Age will result in exploding cables.
 In addition to voltage maximums, cables have a nominal and maximum
 amount of current they can carry. Exceeding the maximum current will
 also result in explosions. Both of these events can be prevented through
-the use of an [electrical breaker](Electrical_Breaker.md).
+the use of an [electrical breaker](Electrical_Breaker).
 
 **Nominals:**\
 Low Voltage Cable=50V,20A\
@@ -214,6 +214,6 @@ as long as none of the wires short to the ground without resistance.
 
 ## See Also
 
-- [Signal Cable](Signal_Cable.md)
+- [Signal Cable](Signal_Cable)
 
-**Category:** [Category: Blocks](Category_Blocks.md)
+**Category:** [Category: Blocks](Category_Blocks)

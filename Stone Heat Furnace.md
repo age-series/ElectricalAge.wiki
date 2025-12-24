@@ -10,8 +10,8 @@ stackable: Yes
 
 
 The **Stone Heat Furnace** provides heat either direct to other blocks
-or via [Copper Thermal Cable](Copper_Thermal_Cable.md). They are
-typically used to create a heat gradient for [Turbine](Heat_Turbine.md).
+or via [Copper Thermal Cable](Copper_Thermal_Cable). They are
+typically used to create a heat gradient for [Turbine](Heat_Turbine).
 
 ## Crafting
 
@@ -35,7 +35,7 @@ typically used to create a heat gradient for [Turbine](Heat_Turbine.md).
 
 If set to internal control, you can move the Gauges yourself. If set to
 external, the Gauges are controlled by a signal coming in over a [Signal
-Cable](Signal_Cable.md).
+Cable](Signal_Cable).
 
 ### Take/Decline Fuel (B)
 
@@ -45,15 +45,15 @@ consume fuel. If it is left off, the furnace won\'t consume any fuel.
 ### Regulator Slot (C)
 
 Normally only the Control Gauge can be controlled. If you have a
-[Regulator](Regulator.md) installed, you can set a particular
+[Regulator](Regulator) installed, you can set a particular
 temperature for the furnace to hold. The [Analog
-Regulator](Regulator.md) does so gradually, finding the exact right
+Regulator](Regulator) does so gradually, finding the exact right
 control setting, while the 1%/10% regulators work approximately like a
 standard thermostat.
 
 ### Combustion Chamber Slot (D)
 
-At least 1 [Combustion Chamber](Combustion_Chamber.md) is needed for the
+At least 1 [Combustion Chamber](Combustion_Chamber) is needed for the
 Stone Heat Furnace to work. Add a second to improve efficiency.
 
 ### Fuel Slot (E)
@@ -81,6 +81,6 @@ correlates to its position on the bar.
 
 ## See also
 
-- [Copper Thermal Cable](Copper_Thermal_Cable.md)
-- [Combustion Chamber](Combustion_Chamber.md)
-- [Regulator](Regulator.md)
+- [Copper Thermal Cable](Copper_Thermal_Cable)
+- [Combustion Chamber](Combustion_Chamber)
+- [Regulator](Regulator)

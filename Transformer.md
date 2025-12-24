@@ -18,7 +18,7 @@ it works only with AC.
 
 To use the DC-DC converter correctly you have to put a specified amount
 of wires on each winding and the [Ferromagnetic
-Core](Ferromagnetic_Core.md).
+Core](Ferromagnetic_Core).
 
 There is primary and secondary winding but you can swap it. Each winding
 is marked with a green or yellow rectangle.
@@ -42,8 +42,8 @@ n~pri~ = Amount of wires in primary winding
 \
 \
 In this example the green winding has 1 [Low Voltage
-Cable](Electrical_Cables.md) and voltage on it is **50V**.\
-The yellow winding have 4 [Medium Voltage Cables](Electrical_Cables.md)
+Cable](Electrical_Cables) and voltage on it is **50V**.\
+The yellow winding have 4 [Medium Voltage Cables](Electrical_Cables)
 and according to above formula, the voltage will be **200V**.\
 *V~sec~ = (50V · 4) / 1*
 
@@ -65,7 +65,7 @@ and according to above formula, the voltage will be **200V**.\
 
 ## See also
 
-- [Electrical Cables](Electrical_Cables.md)
-- [Ferromagnetic Core](Ferromagnetic_Core.md)
+- [Electrical Cables](Electrical_Cables)
+- [Ferromagnetic Core](Ferromagnetic_Core)
 
-**Category:** [Category: Blocks](Category_Blocks.md)
+**Category:** [Category: Blocks](Category_Blocks)

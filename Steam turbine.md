@@ -1,5 +1,5 @@
 Steam turbines take steam and convert it into mechanical power. You need
-to use [Generator](Generator.md) to convert mechanical power into
+to use [Generator](Generator) to convert mechanical power into
 electric power. 
 **Block**
 blockname: Steam turbine
@@ -17,8 +17,8 @@ stackable: No
 
 ## See Also
 
-- [Steam turbine example](Steam_turbine_example.md)
-- [Gas turbine](Gas_turbine.md)
-- [Generator](Generator.md)
+- [Steam turbine example](Steam_turbine_example)
+- [Gas turbine](Gas_turbine)
+- [Generator](Generator)
 
-**Category:** [Category: Shaft Power](Category_Shaft_Power.md)
+**Category:** [Category: Shaft Power](Category_Shaft_Power)

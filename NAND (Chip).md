@@ -17,4 +17,4 @@ gate can be used with 2 or 3 inputs in the exact same way.
 Play with the 3 buttons to see the function of the NAND gate. You will
 see that the output is only 0 (low) if all 3 inputs are 1 (high).
 
-**Category:** [Category: Digital chips](Category_Digital_chips.md)
+**Category:** [Category: Digital chips](Category_Digital_chips)

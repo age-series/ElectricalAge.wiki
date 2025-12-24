@@ -27,15 +27,15 @@ speed.
 The **Machine Booster** is used in machines to increase their processing
 speed. The following machines will accept the **Machine Booster**:
 
-- [50V Macerator](50V_Macerator.md)
-- [200V Macerator](200V_Macerator.md)
-- [50V Plate Machine](50V_Plate_Machine.md)
-- [200V Plate Machine](200V_Plate_Machine.md)
-- [50V Compressor](50V_Compressor.md)
-- [200V Compressor](200V_Compressor.md)
-- [50V Magnetizer](50V_Magnetizer.md)
-- [200V Magnetizer](200V_Magnetizer.md)
-- [800V Arc Furnace](800V_Arc_Furnace.md)
+- [50V Macerator](50V_Macerator)
+- [200V Macerator](200V_Macerator)
+- [50V Plate Machine](50V_Plate_Machine)
+- [200V Plate Machine](200V_Plate_Machine)
+- [50V Compressor](50V_Compressor)
+- [200V Compressor](200V_Compressor)
+- [50V Magnetizer](50V_Magnetizer)
+- [200V Magnetizer](200V_Magnetizer)
+- [800V Arc Furnace](800V_Arc_Furnace)
 
 A machine will accept up to 5 **Machine Boosters**.
 
@@ -46,58 +46,58 @@ single machine connected to a Electrical Source set to it\'s rated
 voltage and using the cable of it\'s voltage class. Your results may not
 exactly match this data sheet. All values rounded.
 
-- [50V Macerator](50V_Macerator.md)
+- [50V Macerator](50V_Macerator)
 
 No Boosters: 3.95 A, 200 W One Booster: 5.45 A, 275 W Two Boosters: 7.45
 A, 370 W Three Boosters: 10.0 A, 505 W Four Boosters: 14.0 A, 690 W Five
 Boosters: 19.0 A, 930 W
 
-- [200V Macerator](200V_Macerator.md)
+- [200V Macerator](200V_Macerator)
 
 No Boosters: 2.0 A, 400 W One Booster: 2.75 A, 545 W Two Boosters: 3.75
 A, 750 W Three Boosters: 5.15 A, 1000 W Four Boosters: 7.05 A, 1400 W
 Five Boosters: 9.65 A, 1900 W
 
-- [50V Plate Machine](50V_Plate_Machine.md)
+- [50V Plate Machine](50V_Plate_Machine)
 
 No Boosters: 3.95 A, 200 W One Booster: 5.45 A, 270 W Two Boosters: 7.75
 A, 370 W Three Boosters: 10.0 A, 505 W Four Boosters: 14.0 A, 690 W Five
 Boosters: 19.0 A, 930 W
 
-- [200V Plate Machine](200V_Plate_Machine.md)
+- [200V Plate Machine](200V_Plate_Machine)
 
 No Boosters: 2.0 A, 400 W One Booster: 2.75 A, 545 W Two Boosters: 3.75
 A, 750 W Three Boosters: 5.15 A, 1000 W Four Boosters: 7.05 A, 1400 W
 Five Boosters: 9.65 A, 1900 W
 
-- [50V Compressor](50V_Compressor.md)
+- [50V Compressor](50V_Compressor)
 
 No Boosters: 3.95 A, 200 W One Booster: 5.45 A, 270 W Two Boosters: 7.75
 A, 370 W Three Boosters: 10.0 A, 505 W Four Boosters: 14.0 A, 690 W Five
 Boosters: 19.0 A, 930 W
 
-- [200V Compressor](200V_Compressor.md)
+- [200V Compressor](200V_Compressor)
 
 No Boosters: 2.0 A, 400 W One Booster: 2.75 A, 545 W Two Boosters: 3.75
 A, 750 W Three Boosters: 5.15 A, 1000 W Four Boosters: 7.05 A, 1400 W
 Five Boosters: 9.65 A, 1900 W
 
-- [50V Magnetizer](50V_Magnetizer.md)
+- [50V Magnetizer](50V_Magnetizer)
 
 No Boosters: 3.95 A, 200 W One Booster: 5.45 A, 270 W Two Boosters: 7.75
 A, 370 W Three Boosters: 10.0 A, 505 W Four Boosters: 14.0 A, 690 W Five
 Boosters: 19.0 A, 930 W
 
-- [200V Magnetizer](200V_Magnetizer.md)
+- [200V Magnetizer](200V_Magnetizer)
 
 No Boosters: 2.0 A, 400 W One Booster: 2.75 A, 545 W Two Boosters: 3.75
 A, 750 W Three Boosters: 5.15 A, 1000 W Four Boosters: 7.05 A, 1400 W
 Five Boosters: 9.65 A, 1900 W
 
-- [800V Arc Furnace](800V_Arc_Furnace.md)
+- [800V Arc Furnace](800V_Arc_Furnace)
 
 No Boosters: 12.5 A, 9800 W One Booster: 17.0 A, 13500 W Two Boosters:
 23.5 A, 18800 W Three Boosters: 32.5 A, 26000 W Four Boosters: 44.5 A,
 35000 W Five Boosters: 61.0 A, 49000 W
 
-**Category:** [Category: Items](Category_Items.md)
+**Category:** [Category: Items](Category_Items)
