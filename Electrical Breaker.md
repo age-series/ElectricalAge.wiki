@@ -47,4 +47,4 @@ are fine. This also means that the internal cable is susceptible to
 overvoltage explosions if the wrong cable is used or the breaker is set
 incorrectly.
 
-**Category:** Blocks
+**Category:** [Category: Blocks](Category_Blocks.md)

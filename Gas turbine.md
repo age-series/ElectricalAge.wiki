@@ -55,4 +55,4 @@ the Gas Turbine.
 
 - [Steam turbine](Steam_turbine.md)
 
-**Category:** Category:Shaft Power
+**Category:** [Category: Shaft Power](Category_Shaft_Power.md)

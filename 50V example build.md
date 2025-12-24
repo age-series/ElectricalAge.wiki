@@ -133,4 +133,4 @@ Motors](Advanced_Motors.md) and [Advanced Machine
 Blocks](Advanced_Machine_Blocks.md), you can move on to **[200V example
 build](200V_example_build.md)**.
 
-**Category:** Example
+**Category:** [Category: Example](Category_Example.md)

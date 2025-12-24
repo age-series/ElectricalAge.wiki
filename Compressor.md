@@ -57,4 +57,4 @@ pressures. This may cause the materials to undergo various changes.
 |---------------|------------------------|--------|
 | Cinnabar Dust | Purified Cinnabar Dust | 1      |
 
-**Category:** Category:50 Volts **Category:** Category:200 Volts
+**Category:** [Category: 50 Volts](Category_50_Volts.md) [Category: 200 Volts](Category_200_Volts.md)

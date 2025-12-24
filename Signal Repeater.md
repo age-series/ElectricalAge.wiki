@@ -28,4 +28,4 @@ signal range up to 32 blocks from the repeater.
 - [Signal Transmitter](Signal_Transmitter.md)
 - [Signal Receiver](Signal_Receiver.md)
 
-**Category:** Blocks **Category:** Signal
+**Category:** [Category: Blocks](Category_Blocks.md) [Category: Signal](Category_Signal.md)

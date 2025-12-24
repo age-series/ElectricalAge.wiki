@@ -55,4 +55,4 @@ It can be charged in [Battery Charger](Battery_Charger.md).
 - [Portable Battery](Portable_Battery.md)
 - [Battery Charger](Battery_Charger.md)
 
-**Category:** Items
+**Category:** [Category: Items](Category_Items.md)

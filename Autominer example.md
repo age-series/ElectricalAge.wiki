@@ -95,4 +95,4 @@ Overhead view:
 
 See **[Examples](Examples.md)** for other ideas on what to do
 
-**Category:** Example
+**Category:** [Category: Example](Category_Example.md)

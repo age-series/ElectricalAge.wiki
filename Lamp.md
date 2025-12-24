@@ -201,5 +201,5 @@ for tall rooms.
 - [Lamp Supply](Lamp_Supply.md)
 - [Light Bulb](Light_Bulb.md)
 
-**Category:** Blocks **Category:** Category:50 Volts **Category:**
+**Category:** [Category: Blocks](Category_Blocks.md) [Category: 50 Volts](Category_50_Volts.md)
 Category:200 Volts

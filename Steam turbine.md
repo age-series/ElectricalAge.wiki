@@ -21,4 +21,4 @@ stackable: No
 - [Gas turbine](Gas_turbine.md)
 - [Generator](Generator.md)
 
-**Category:** Category:Shaft Power
+**Category:** [Category: Shaft Power](Category_Shaft_Power.md)

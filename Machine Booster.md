@@ -100,4 +100,4 @@ No Boosters: 12.5 A, 9800 W One Booster: 17.0 A, 13500 W Two Boosters:
 23.5 A, 18800 W Three Boosters: 32.5 A, 26000 W Four Boosters: 44.5 A,
 35000 W Five Boosters: 61.0 A, 49000 W
 
-**Category:** Items
+**Category:** [Category: Items](Category_Items.md)

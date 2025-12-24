@@ -63,4 +63,4 @@ red and blue stuff.
 
 ![The screen becomes more cracked as you break blocks with it. Eventually, the screen will malfunction. If the scanner continues to be misused, the screen dies and the entire unit must be replaced.](img/BrokenScanner.png)
 
-**Category:** Tools
+**Category:** [Category: Tools](Category_Tools.md)

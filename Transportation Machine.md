@@ -94,4 +94,4 @@ on use. How would one accomplish that? Good question!
 
 ![This setup will allow you to both send and receive entities, as the solar panels are providing enough Joules for operation.](img/Full_Transporter.png)
 
-**Category:** Blocks
+**Category:** [Category: Blocks](Category_Blocks.md)

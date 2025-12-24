@@ -65,5 +65,5 @@ the range to the lamps that can be supplied is 32 blocks, but you can
 extend the range by placing more cables into that slot, 1 additional
 cable extends the range by 1 block.
 
-**Category:** Blocks **Category:** Category:50 Volts **Category:**
+**Category:** [Category: Blocks](Category_Blocks.md) [Category: 50 Volts](Category_50_Volts.md)
 Category:200 Volts

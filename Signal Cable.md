@@ -72,4 +72,4 @@ switches is on, the network will have a value of 50%, or 25V.
 
 - [Electrical Cables](Electrical_Cables.md)
 
-**Category:** Blocks
+**Category:** [Category: Blocks](Category_Blocks.md)

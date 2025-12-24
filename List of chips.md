@@ -1,4 +1,4 @@
-## [Digital chips](:Category:Digital_chips.md)
+## [Digital chips](Category_Digital_chips.md)
 
 - [NOT (Chip)](NOT_(Chip).md)
 - [AND (Chip)](AND_(Chip).md)
@@ -11,12 +11,12 @@
 - [JK Flip-Flop (Chip)](JK_Flip-Flop_(Chip).md)
 - [PAL (Chip)](PAL_(Chip).md)
 
-## [Mixed signal chips](:Category:Mixed_signal_chips.md)
+## [Mixed signal chips](Category_Mixed_signal_chips.md)
 
 - [Oscillator (Chip)](Oscillator_(Chip).md)
 - [Schmitt Trigger (Chip)](Schmitt_Trigger_(Chip).md)
 
-## [Analog chips](:Category:Analog_chips.md)
+## [Analog chips](Category_Analog_chips.md)
 
 - [Amplifier (Chip)](Amplifier_(Chip).md)
 - [Voltage controlled amplifier
@@ -30,4 +30,4 @@
 - [OpAmp (Chip)](OpAmp_(Chip).md)
 - [PID Regulator (Chip)](PID_Regulator_(Chip).md)
 
-**Category:** Chips
+**Category:** [Category: Chips](Category_Chips.md)

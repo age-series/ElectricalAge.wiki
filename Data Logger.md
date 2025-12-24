@@ -52,4 +52,4 @@ loggers store 128 data points.
 - [Signal Cable](Signal_Cable.md)
 - [Signal Receiver](Signal_Receiver.md)
 
-**Category:** Blocks
+**Category:** [Category: Blocks](Category_Blocks.md)

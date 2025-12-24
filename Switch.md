@@ -76,4 +76,4 @@ Same as cables they were made of, Both having limits. Refer to
 All four variants of Swithes Can break an electric circuit, interupting
 the current. &AdIO&
 
-**Category:** Blocks
+**Category:** [Category: Blocks](Category_Blocks.md)

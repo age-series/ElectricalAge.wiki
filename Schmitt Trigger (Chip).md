@@ -24,4 +24,4 @@ even in the case the input voltage is between 10V and 30V.
 
 - [wikipedia:Schmitt_trigger](wikipedia:Schmitt_trigger.md)
 
-**Category:** Category:Mixed signal chips
+**Category:** [Category: Mixed signal chips](Category_Mixed_signal_chips.md)

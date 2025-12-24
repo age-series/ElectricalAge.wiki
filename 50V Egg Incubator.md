@@ -40,5 +40,5 @@ status bar.
 Try to keep the input status bar\'s color at green at all times for
 desired operation.
 
-**Category:** Blocks **Category:** Blocks **Category:**
+**Category:** [Category: Blocks](Category_Blocks.md) [Category: Blocks](Category_Blocks.md)
 Category:50 Volts

@@ -56,4 +56,4 @@ operations take 10kJ of energy.
 - [Iron Ingot](Iron_Ingot.md) into [Iron Plate](Iron_Plate.md); and
 - [Gold Ingot](Gold_Ingot.md) into [Gold Plate](Gold_Plate.md).
 
-**Category:** Category:50 Volts **Category:** Category:200 Volts
+**Category:** [Category: 50 Volts](Category_50_Volts.md) [Category: 200 Volts](Category_200_Volts.md)

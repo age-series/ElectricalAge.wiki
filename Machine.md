@@ -16,5 +16,5 @@ adds item storage networks, etc. These mods and others require power
 from somewhere, and you can use the [Exporter](Exporter.md) to power
 them from your Electrical Age grid.
 
-See [:Category:Machines](:Category:Machines.md) for the list of
+See [Category: Machines](Category_Machines.md) for the list of
 documented machines in Electrical Age.

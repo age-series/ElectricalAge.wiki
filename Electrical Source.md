@@ -29,4 +29,4 @@ probably do.
 
 ![Electricalsource-ground.png](img/Electricalsource-ground.png)
 
-**Category:** Blocks
+**Category:** [Category: Blocks](Category_Blocks.md)

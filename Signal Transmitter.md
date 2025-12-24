@@ -36,4 +36,4 @@ signal for a short period.
 - [Signal Repeater](Signal_Repeater.md)
 - [Signal Receiver](Signal_Receiver.md)
 
-**Category:** Blocks **Category:** Signal
+**Category:** [Category: Blocks](Category_Blocks.md) [Category: Signal](Category_Signal.md)

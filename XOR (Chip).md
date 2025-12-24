@@ -15,4 +15,4 @@ Play with the 3 buttons to see the function of the XOR gate. You will
 see that the output is only 1 (high) if one or all three inputs are 1
 (high), in any other case the output will be 0 (low).
 
-**Category:** Category:Digital chips
+**Category:** [Category: Digital chips](Category_Digital_chips.md)

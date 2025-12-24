@@ -23,4 +23,4 @@ your game ,or\...\....
 
 - [wikipedia:NOT gate](wikipedia:NOT_gate.md)
 
-**Category:** Category:Digital chips
+**Category:** [Category: Digital chips](Category_Digital_chips.md)

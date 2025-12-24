@@ -31,4 +31,4 @@ The Nixie Tube has a signal input on it\'s backside.
 This block can display a value ranging from 1 - 9, the input it is
 receiving on the back determines what number it will display.
 
-**Category:** Blocks
+**Category:** [Category: Blocks](Category_Blocks.md)

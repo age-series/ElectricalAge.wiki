@@ -46,4 +46,4 @@ You now have a good jumping off point for the other advanced
 You could consider building the **[Autominer
 example](Autominer_example.md)**.
 
-**Category:** Example
+**Category:** [Category: Example](Category_Example.md)

@@ -85,5 +85,5 @@ boosters](Machine_Booster.md) per device is 5.
 - [Portable Condensator](Portable_Condensator.md)
 - [Electrical Source](Electrical_Source.md)
 
-**Category:** Blocks **Category:** Category:50 Volts **Category:**
+**Category:** [Category: Blocks](Category_Blocks.md) [Category: 50 Volts](Category_50_Volts.md)
 Category:200 Volts

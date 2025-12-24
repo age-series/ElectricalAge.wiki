@@ -16,4 +16,4 @@ to be pointed at.
 
 ![PAL_Color_Map.png](img/PAL_Color_Map.png)
 
-**Category:** Category:Digital chips
+**Category:** [Category: Digital chips](Category_Digital_chips.md)

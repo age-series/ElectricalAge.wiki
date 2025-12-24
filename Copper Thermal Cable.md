@@ -43,4 +43,4 @@ nearly impervious to overheating.
 - Result: Copper_Thermal_Cable
 - Quantity: 1
 
-**Category:** Blocks
+**Category:** [Category: Blocks](Category_Blocks.md)

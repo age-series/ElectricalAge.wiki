@@ -216,4 +216,4 @@ as long as none of the wires short to the ground without resistance.
 
 - [Signal Cable](Signal_Cable.md)
 
-**Category:** Blocks
+**Category:** [Category: Blocks](Category_Blocks.md)

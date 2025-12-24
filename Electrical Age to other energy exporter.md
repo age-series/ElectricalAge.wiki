@@ -98,5 +98,5 @@ handling the 60,000W load.
 
 ![A design which allows for the maximum conversion](img/Max_Conversion.png)
 
-**Category:** Category:50 Volts **Category:** Category:200 Volts
-**Category:** Category:800 Volts
+**Category:** [Category: 50 Volts](Category_50_Volts.md) [Category: 200 Volts](Category_200_Volts.md)
+**Category:** [Category: 800 Volts](Category_800_Volts.md)

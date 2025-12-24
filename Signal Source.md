@@ -24,4 +24,4 @@ above 25V.
 
 ![Signal source state indicator.](img/Signal_source_light.png)
 
-**Category:** Blocks
+**Category:** [Category: Blocks](Category_Blocks.md)

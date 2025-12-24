@@ -68,4 +68,4 @@ and according to above formula, the voltage will be **200V**.\
 - [Electrical Cables](Electrical_Cables.md)
 - [Ferromagnetic Core](Ferromagnetic_Core.md)
 
-**Category:** Blocks
+**Category:** [Category: Blocks](Category_Blocks.md)

@@ -56,4 +56,4 @@ It can be charged in [Battery Charger](Battery_Charger.md).
 - [Portable Condensator](Portable_Condensator.md)
 - [X-Ray Scanner](X-Ray_Scanner.md)
 
-**Category:** Items
+**Category:** [Category: Items](Category_Items.md)

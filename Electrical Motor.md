@@ -26,4 +26,4 @@ The **Electrical Motor** is a crafting component used in the creation of
 machines such as the [Wind turbine](Wind_turbine.md) or [Water
 turbine](Water_turbine.md).
 
-**Category:** Items
+**Category:** [Category: Items](Category_Items.md)

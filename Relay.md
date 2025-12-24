@@ -90,4 +90,4 @@ cables.
 - Result: Very_High_Voltage_Relay
 - Quantity: 1
 
-**Category:** Blocks **Category:** Signal
+**Category:** [Category: Blocks](Category_Blocks.md) [Category: Signal](Category_Signal.md)

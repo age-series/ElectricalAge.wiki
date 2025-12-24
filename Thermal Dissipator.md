@@ -31,4 +31,4 @@ It\'s required to provide electricity source for active dissipators.
 50V/50W for Small Active Thermal Dissipator and 200V/60W for the 200V
 Active Thermal Dissipator.
 
-**Category:** Category:50 Volts **Category:** Category:200 Volts
+**Category:** [Category: 50 Volts](Category_50_Volts.md) [Category: 200 Volts](Category_200_Volts.md)

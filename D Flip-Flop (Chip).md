@@ -8,4 +8,4 @@ memory cell where the clock input triggers the saving process.
 Change the D input by clicking on the button left to the chip and save
 the state to the D flip-flop by bushing the button below the chip.
 
-**Category:** Category:Digital chips
+**Category:** [Category: Digital chips](Category_Digital_chips.md)

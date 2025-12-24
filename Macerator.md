@@ -69,4 +69,4 @@ You can use a [Machine Booster](Machine_Booster.md) to speed up the
 Details about power usage and machine boosters can be found in the
 [Machine Booster](Machine_Booster.md) page.
 
-**Category:** Category:50 Volts **Category:** Category:200 Volts
+**Category:** [Category: 50 Volts](Category_50_Volts.md) [Category: 200 Volts](Category_200_Volts.md)

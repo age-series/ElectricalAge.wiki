@@ -61,4 +61,4 @@ Bottom: 400 rad/s
 
 - [Steam turbine example](Steam_turbine_example.md)
 
-**Category:** Category:Shaft Power
+**Category:** [Category: Shaft Power](Category_Shaft_Power.md)

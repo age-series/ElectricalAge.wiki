@@ -68,4 +68,4 @@ proving to be more and more unrealistic. Eventually, it will be time to
 leave your turbines behind and generate power via
 [Generators](Generator.md).
 
-**Category:** Category:50 Volts **Category:** Category:200 Volts
+**Category:** [Category: 50 Volts](Category_50_Volts.md) [Category: 200 Volts](Category_200_Volts.md)

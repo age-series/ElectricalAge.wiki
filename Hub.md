@@ -41,4 +41,4 @@ Be careful when working around high voltage differences.
 
 ![Usage of hubs for routing multiple cables](img/Hub2.png)
 
-**Category:** Blocks
+**Category:** [Category: Blocks](Category_Blocks.md)

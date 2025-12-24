@@ -80,4 +80,4 @@ You can use this mode to control one [Relay](Relay.md) by multiple
 - [Signal Repeater](Signal_Repeater.md)
 - [Signal Transmitter](Signal_Transmitter.md)
 
-**Category:** Blocks **Category:** Signal
+**Category:** [Category: Blocks](Category_Blocks.md) [Category: Signal](Category_Signal.md)

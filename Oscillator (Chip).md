@@ -5,4 +5,4 @@ output frequency.
 Play with the signal trimmer and observe the output signal of the
 oscillator on the data logger.
 
-**Category:** Category:Mixed signal chips
+**Category:** [Category: Mixed signal chips](Category_Mixed_signal_chips.md)

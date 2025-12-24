@@ -293,4 +293,4 @@ which have different purposes and degrees of efficiency.
 - [Lamp](Lamp.md)
 - [Electrical Cables](Electrical_Cables.md)
 
-**Category:** Items
+**Category:** [Category: Items](Category_Items.md)
