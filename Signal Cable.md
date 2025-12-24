@@ -16,7 +16,7 @@ farms, traps, and numerous other applications.
 
 ## Crafting
 
-`<b>`{=html}Signal Cable`</b>`{=html} 
+**Signal Cable** 
 **Crafting Grid**
 Slot 1: Rubber
 Slot 4: Iron_Cable

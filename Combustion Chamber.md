@@ -12,7 +12,7 @@ It improves heat up speed of the furnace.
 
 ## Crafting
 
-`<b>`{=html}Combustion Chamber`</b>`{=html} 
+**Combustion Chamber** 
 **Crafting Grid**
 Slot 2: Stone
 Slot 4: Stone

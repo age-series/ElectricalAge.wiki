@@ -10,7 +10,7 @@ devices on/off
 
 ## Crafting
 
-`<b>`{=html}Low Voltage Switch`</b>`{=html} 
+**Low Voltage Switch** 
 **Crafting Grid**
 Slot 3: Copper_Cable
 Slot 5: Copper_Cable
@@ -20,8 +20,8 @@ Slot 9: Low_Voltage_Cable
 result: Low_Voltage_Switch
 
 
-![Common Switch usage example](img/Switches.png) `<b>`{=html}Medium
-voltage Switch`</b>`{=html} 
+![Common Switch usage example](img/Switches.png) **Medium
+voltage Switch** 
 **Crafting Grid**
 Slot 3: Copper_Cable
 Slot 4: Rubber
@@ -32,8 +32,8 @@ Slot 8: Rubber
 Slot 9: Medium_Voltage_Cable
 result: Medium_Voltage_Switch
 
- `<b>`{=html}High Voltage
-Switch`</b>`{=html} 
+ **High Voltage
+Switch** 
 **Crafting Grid**
 Slot 1: Rubber
 Slot 2: Rubber
@@ -48,7 +48,7 @@ result: High_Voltage_Switch
 
 
 ![High and Very High Voltage Switches Look diffrent](img/HV_Switch.png)
-`<b>`{=html}Very High Voltage Switch`</b>`{=html} 
+**Very High Voltage Switch** 
 **Crafting Grid**
 Slot 1: Rubber
 Slot 2: Rubber

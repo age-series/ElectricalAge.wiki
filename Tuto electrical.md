@@ -93,7 +93,7 @@ electrons).
 Combining the principles we just learned, Ohm used them to develop a
 formula:
 
-**`<big>`{=html}V = I \* R`</big>`{=html}**
+**V = I \* R**
 
 Where the letters are:
 

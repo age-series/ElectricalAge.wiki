@@ -13,7 +13,7 @@ of different voltages.
 
 ## Crafting
 
-`<b>`{=html}Hub`</b>`{=html} 
+**Hub** 
 **Crafting Grid**
 Slot 1: Iron_Ignot
 Slot 3: Iron_Ignot
@@ -33,7 +33,7 @@ adjust the direction of electricity flow by clicking the paths on and
 off. Paths don\'t have to be mutually exclusive; you can make a Y or
 T-junction if you want. The hub won\'t connect to any wires near it
 without a wire in the slot in the GUI. Unfortunately, the hub doesn\'t
-care `<i>`{=html}what`</i>`{=html} wire it connects to once you put a
+care *what* wire it connects to once you put a
 wire in the slot. If you accidentally place a low voltage wire in the
 slot next to a high voltage circuit, the hub will connect and explode.
 Be careful when working around high voltage differences.

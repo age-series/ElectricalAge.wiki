@@ -12,7 +12,7 @@ stackable: Yes
 
 ## Crafting
 
-`<b>`{=html}Nixie Tube`</b>`{=html} 
+**Nixie Tube** 
 **Crafting Grid**
 Slot 2: Glass_Pane
 Slot 4: Glass_Pane

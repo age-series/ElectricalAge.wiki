@@ -3,7 +3,7 @@ in certain machines to control them.
 
 ## Crafting
 
-`<b>`{=html}Analogic Regulator`</b>`{=html} 
+**Analogic Regulator** 
 **Crafting Grid**
 Slot 1: Redstone
 Slot 3: Redstone

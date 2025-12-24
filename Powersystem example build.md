@@ -1,31 +1,30 @@
-`<big>`{=html}This page is in progress`</big>`{=html}\
+This page is in progress
 \
 Here i you can see my Creative World, i have created with the ELN-Mod\
 
 ## Overview
 
-\
-\# power plant with solar panels, wind turbines and water turbines
+power plant with solar panels, wind turbines and water turbines
 
 1.  more wind turbines and water collector
 2.  village
 3.  Gasturbine powerplant (not attached to power system at the moment)
 4.  desert village
 
-\
+
 ![Powersystem_example_1.png](img/Powersystem_example_1.png)\
 
 ## Power plant renewable energy
 
+According to 1. in the Overview image
 \
-`<big>`{=html}According to 1. in the Overview image`</big>`{=html}\
 \
 This is the Power plant that produces 100% green energy, it contains
 some batteries to compensate power fluctuations caused by the weather
 and the day/night cycle.\
 ![Powersystem_example_2.png](img/Powersystem_example_2.png)\
 \
-===== Solar power =====\
+### Solar power
 4 Solar panels in series are needed to get the same voltage as the wind
 turbines and water turbines.\
 ![Powersystem_example_3.png](img/Powersystem_example_3.png)\
@@ -37,7 +36,7 @@ diode to prevent current flow from the powersystem back to the ground.\
 I used a Resistor of 56Ω.\
 \
 \
-===== Wind power =====\
+### Wind power
 Wind turbines\
 ![Powersystem_example_6.png](img/Powersystem_example_6.png)\
 \
@@ -50,8 +49,8 @@ wind speed.\
 Grounding makes here no sense, because the wind blows day and night\
 ![Powersystem_example_8.png](img/Powersystem_example_8.png)\
 \
-===== Water power =====\
-`<big>`{=html}According to 2. in the Overview image`</big>`{=html}\
+### Water power
+`<big>`According to 2. in the Overview image`</big>`\
 \
 Here the Water for the Water turbines gets collected, this is not
 necessary for the Turbines to work, but it looks nicer.\
@@ -75,7 +74,7 @@ and connect the Waterturbines to the ground.\
 ![Powersystem_example_13.png](img/Powersystem_example_13.png)\
 \
 \
-===== Batteries =====\
+### Batteries
 Because renewable energies hasn\'t the same power all the time, day
 night cycle, wind speed, more or less water.\
 I built a little battery bank to compensate these differences.\
@@ -88,7 +87,7 @@ pictures below\
 \
 ![Powersystem_example_18.png](img/Powersystem_example_18.png)\
 \
-===== Transformer Station =====\
+### Transformer Station
 To provide the produced power, a Transformer Station is needed.\
 Here the voltage is transformed up to 13kV, and fed in the Power lines\
 ![Powersystem_example_15.png](img/Powersystem_example_15.png)\
@@ -98,9 +97,9 @@ Here the voltage is transformed up to 13kV, and fed in the Power lines\
 ![Powersystem_example_19.png](img/Powersystem_example_19.png)\
 \
 \
-== Villages ==\
-`<big>`{=html}According to 3. and 5. in the Overview
-image`</big>`{=html}\
+## Villages
+`<big>`According to 3. and 5. in the Overview
+image`</big>`\
 \
 \
 The Power lines from above with the Power plant (1. from overview) at

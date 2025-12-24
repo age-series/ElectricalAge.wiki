@@ -15,7 +15,7 @@ in a network.
 
 ## Crafting
 
-`<b>`{=html}Ground Cable`</b>`{=html} 
+**Ground Cable** 
 **Crafting Grid**
 Slot 2: Copper_Cable
 Slot 5: Copper_Cable

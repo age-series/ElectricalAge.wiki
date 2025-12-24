@@ -54,10 +54,14 @@ portable electrical device you have should go into X-Ray Scanner.
 After it\'s been charged (read above for information on how to charge
 it) right click, and it should power on after being initialized. On the
 screen of the X-Ray Scanner you will probably see a bunch of orange to
-red and blue stuff. These next few things are very important to
-remember. `<u>`{=html}**Blue is Air/Nothing, Yellow and Green are Ores,
-Red is Dirt/Grass, and Orange blocks are ore(s) that are behind a
-block.**`</u>`{=html} Now you\'re set!
+red and blue stuff.
+
+* Blue is Air/Nothing
+* Yellow and Green are Ores,
+* Red is Dirt/Grass
+* Orange blocks are ore(s) that are behind a block
+
+\
 ![Example usage of the X-Ray Scanner](img/XSExample.png)
 
 ![The screen becomes more cracked as you break blocks with it. Eventually, the screen will malfunction. If the scanner continues to be misused, the screen dies and the entire unit must be replaced.](img/BrokenScanner.png)

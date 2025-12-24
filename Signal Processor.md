@@ -12,7 +12,7 @@ tool: None
 
 ## Crafting
 
-`<b>`{=html}Signal Processor`</b>`{=html} 
+**Signal Processor** 
 **Crafting Grid**
 Slot 1: Iron Ingot
 Slot 2: Signal Cable

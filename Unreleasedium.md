@@ -14,7 +14,7 @@ unreleasedium can not be obtained at the moment of creating this page.
 
 At the moment has use only in one crafting recipe:
 
-`<b>`{=html}Creative cable`</b>`{=html} 
+**Creative cable** 
 **Crafting Grid**
 Slot 2: Synthetic_Diamond
 Slot 5: Unreleasedium

@@ -104,7 +104,7 @@ the voltage constantly, you would need a loop of some kind.
 ### ComputerCraft
 
 The above code works in ComputerCraft, you just need to change how you
-create the `<b>`{=html}probe`</b>`{=html} proxy:
+create the **probe** proxy:
 
     local probe = peripheral.find("ElnProbe")
 

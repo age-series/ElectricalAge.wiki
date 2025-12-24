@@ -8,7 +8,7 @@ stackable: Yes(64)
 
 ## Crafting
 
-`<b>`{=html}Electrical Motor`</b>`{=html} 
+**Electrical Motor** 
 **Crafting Grid**
 Slot 2: Low_Voltage_Cable
 Slot 4: Iron_Cable

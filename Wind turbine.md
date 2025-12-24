@@ -15,8 +15,8 @@ of the simplest forms of generating power
 
 ## Crafting
 
-![WindTurbCraft.png](img/WindTurbCraft.png) `<b>`{=html}Wind
-Turbine`</b>`{=html} In Order to craft wind turbine, you will need: 3x
+![WindTurbCraft.png](img/WindTurbCraft.png) **Wind
+Turbine** In Order to craft wind turbine, you will need: 3x
 Iron Plate 1xElectrical Motor 1xMachine Block
 
 

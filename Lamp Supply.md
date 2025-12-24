@@ -15,7 +15,7 @@ them.
 
 ## Crafting
 
-`<b>`{=html}Lamp Supply`</b>`{=html} 
+**Lamp Supply** 
 **Crafting Grid**
 Slot 2: Iron_Ingot
 Slot 4: Iron_Ingot

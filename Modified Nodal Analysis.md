@@ -28,7 +28,7 @@ capacitors, and inductors, as well as voltage and current sources, and
 condensing it into a set of matrices, and then solving them.
 
 There\'s (according to most major references on the subject) 3 matrices
-to consider: the (square) `<b>`{=html}A`</b>`{=html} matrix (where all
+to consider: the (square) **A** matrix (where all
 of the component details and voltage sources are located), the **z**
 matrix (the things we want to find), and the **x** matrix (the voltages
 and currents we know of). The aim of this is to find all of the things

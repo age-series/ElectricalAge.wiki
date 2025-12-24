@@ -15,7 +15,7 @@ being drawn into the network. Due to the fact they require an
 
 ## Crafting
 
-`<b>`{=html}Hub`</b>`{=html} 
+**Hub** 
 **Crafting Grid**
 Slot 1: Overvoltage_Protection_Chip
 Slot 2: High_Voltage_Relay

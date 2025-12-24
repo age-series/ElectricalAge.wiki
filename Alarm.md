@@ -11,7 +11,7 @@ The **Alarm** is used to alert a player by using a signal.
 
 ## Crafting
 
-`<b>`{=html}Standard Alarm`</b>`{=html} 
+**Standard Alarm** 
 **Crafting Grid**
 Slot 1: Note_Block
 Slot 2: Redstone_Torch
@@ -25,7 +25,7 @@ Slot 9: Iron_Cable
 result: Standard_Alarm
 
 
-`<b>`{=html}Nuclear Alarm`</b>`{=html} 
+**Nuclear Alarm** 
 **Crafting Grid**
 Slot 1: Iron_Cable
 Slot 2: Redstone_Torch

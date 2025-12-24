@@ -12,7 +12,7 @@ combination of each needs to be used to transmit power effectively.
 
 ## Crafting
 
-`<b>`{=html}Low Voltage Cable`</b>`{=html} 
+**Low Voltage Cable** 
 **Crafting Grid**
 Slot 1: Rubber
 Slot 2: Rubber
@@ -35,21 +35,21 @@ Slot 7: Copper_Cable
 result: Low_Voltage_Cable
 number: 2
 
- `<b>`{=html}Medium Voltage Cable`</b>`{=html}
+ **Medium Voltage Cable**
 
 **Crafting Grid**
 Slot 1: Rubber
 Slot 4: Low_Voltage_Cable
 result: Medium_Voltage_Cable
 
- `<b>`{=html}High Voltage Cable`</b>`{=html}
+ **High Voltage Cable**
 
 **Crafting Grid**
 Slot 1: Rubber
 Slot 4: Medium_Voltage_Cable
 result: High_Voltage_Cable
 
- `<b>`{=html}Very High Voltage Cable`</b>`{=html}
+ **Very High Voltage Cable**
 
 **Crafting Grid**
 Slot 1: Rubber
@@ -64,7 +64,7 @@ Slot 9: Rubber
 result: Very_High_Voltage_Cable
 number: 6
 
- `<b>`{=html}Creative cable`</b>`{=html}
+ **Creative cable**
 
 **Crafting Grid**
 Slot 2: Synthetic_Diamond
@@ -123,13 +123,13 @@ amount of current they can carry. Exceeding the maximum current will
 also result in explosions. Both of these events can be prevented through
 the use of an [electrical breaker](Electrical_Breaker.md).
 
-`<b>`{=html}Nominals:`</b>`{=html}\
+**Nominals:**\
 Low Voltage Cable=50V,20A\
 Medium Voltage Cable=200V,10A\
 High Voltage Cable=800V,6.25A\
 Very High Voltage Cable=3200V,4.69A
 
-`<b>`{=html}Maximums:`</b>`{=html}\
+**Maximums:**\
 Low Voltage Cable=60V,24A\
 Medium Voltage Cable=240V,12A\
 High Voltage Cable=1000V,7.5A\

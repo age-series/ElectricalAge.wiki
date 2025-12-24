@@ -9,7 +9,7 @@ stackable: Yes (64)
 ## Obtaining
 
 Wrench could be crafting using this recipe:
-`<b>`{=html}Wrench`</b>`{=html} 
+**Wrench** 
 **Crafting Grid**
 Slot 2: Iron_Cable
 Slot 4: Iron_Cable
@@ -30,8 +30,8 @@ message: **Wire color care N** N is either 1 or 0, where 0 means wire
 now connects with other wires whatever color they are, 1 means that wire
 now connects only with wires of same color.
 
-Also is used to craft `<b>`{=html}[Config Copy
-Tool](Config_Copy_Tool.md)`</b>`{=html} 
+Also is used to craft **[Config Copy
+Tool](Config_Copy_Tool.md)** 
 **Crafting Grid**
 Slot 1: Wrench
 Slot 2: Redstone

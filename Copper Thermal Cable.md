@@ -20,7 +20,7 @@ nearly impervious to overheating.
 
 ## Crafting
 
-`<b>`{=html}Copper Thermal Cable`</b>`{=html} 
+**Copper Thermal Cable** 
 **Crafting Grid**
 Slot 1: Cobblestone
 Slot 2: Cobblestone

@@ -15,7 +15,7 @@ typically used to create a heat gradient for [Turbine](Heat_Turbine.md).
 
 ## Crafting
 
-`<b>`{=html}Stone Heat Furnace`</b>`{=html} 
+**Stone Heat Furnace** 
 **Crafting Grid**
 Slot 1: Stone
 Slot 2: Stone

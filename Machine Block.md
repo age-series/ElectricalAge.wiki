@@ -7,7 +7,7 @@ renewable: No
 
 ## Crafting
 
-`<b>`{=html}Machine Block`</b>`{=html} 
+**Machine Block** 
 **Crafting Grid**
 Slot 1: Iron Ingot
 Slot 2: Iron Ingot

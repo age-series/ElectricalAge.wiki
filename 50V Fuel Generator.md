@@ -12,7 +12,7 @@ liquid fuel. Nominal voltage: 50v, Nominal power: 1.20K W
 
 ## Crafting
 
-`<b>`{=html}50v Fuel Generator`</b>`{=html} 
+**50v Fuel Generator** 
 **Crafting Grid**
 Slot 1: Iron Plate
 Slot 2: Iron Plate

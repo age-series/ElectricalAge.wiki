@@ -11,7 +11,7 @@ The **50V Egg Incubator** is used to hatch eggs.
 
 ## Crafting
 
-`<b>`{=html}50V Egg Incubator`</b>`{=html} 
+**50V Egg Incubator** 
 **Crafting Grid**
 Slot 1: Iron_Ingot
 Slot 2: Glass_Pane
