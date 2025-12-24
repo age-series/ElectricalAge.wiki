@@ -21,33 +21,26 @@ pressures. This may cause the materials to undergo various changes.
 
 
 **Crafting Grid**
-Slot 1: Iron_Ingot
-Slot 2: Redstone
-Slot 3: Iron_Ingot
-Slot 4: Iron_Plate
-Slot 5: Machine_Block
-Slot 6: Iron_Plate
-Slot 7: Iron_Ingot
-Slot 8: Electrical_Motor
-Slot 9: Iron_Ingot
-result: 50V_Compressor
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Iron_Ingot | Redstone | Iron_Ingot |
+| Iron_Plate | Machine_Block | Iron_Plate |
+| Iron_Ingot | Electrical_Motor | Iron_Ingot |
 
-
+- Result: 50V_Compressor
+- Quantity: 1
 
 **Crafting Grid**
-Slot 1: Alloy_Ingot
-Slot 2: Advanced_Chip
-Slot 3: Alloy_Ingot
-Slot 4: Alloy_Plate
-Slot 5: Advanced_Machine_Block
-Slot 6: Alloy_Plate
-Slot 7: Alloy_Ingot
-Slot 8: Advanced_Electrical_Motor
-Slot 9: Alloy_Ingot
-result: 200V_Compressor
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Alloy_Ingot | Advanced_Chip | Alloy_Ingot |
+| Alloy_Plate | Advanced_Machine_Block | Alloy_Plate |
+| Alloy_Ingot | Advanced_Electrical_Motor | Alloy_Ingot |
 
+- Result: 200V_Compressor
+- Quantity: 1
 
 # Current Recipes
 

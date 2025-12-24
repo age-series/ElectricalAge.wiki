@@ -16,16 +16,15 @@ and the hole can be easily covered.
 
 
 **Crafting Grid**
-Slot 1: Advanced_Electrical_Motor
-Slot 2: Advanced_Chip
-Slot 3: Advanced_Electrical_Motor
-Slot 4: Advanced_Machine_Block
-Slot 5: Ore_Scanner
-Slot 6: Advanced_Machine_Block
-Slot 8: Mining_Pipe
-result: Auto_Miner
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Advanced_Electrical_Motor | Advanced_Chip | Advanced_Electrical_Motor |
+| Advanced_Machine_Block | Ore_Scanner | Advanced_Machine_Block |
+|   | Mining_Pipe |   |
 
+- Result: Auto_Miner
+- Quantity: 1
 
 ## How to use the Auto Miner:
 

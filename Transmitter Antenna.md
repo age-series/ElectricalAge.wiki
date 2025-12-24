@@ -17,36 +17,39 @@ ranges are 200m-300m.
 
 50v Transmitter 
 **Crafting Grid**
-Slot 1: Redstone
-Slot 3: Iron_Ingot
-Slot 4: Cheap_Chip
-Slot 5: Iron_Plate
-Slot 7: Redstone
-Slot 9: Iron_Ingot
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Redstone |   | Iron_Ingot |
+| Cheap_Chip | Iron_Plate |   |
+| Redstone |   | Iron_Ingot |
 
+- Result: 
+- Quantity: 1
 
 200v Transmitter 
 **Crafting Grid**
-Slot 1: Cheap_Chip
-Slot 3: Iron_Plate
-Slot 4: Advanced_Chip
-Slot 5: Iron_Plate
-Slot 7: Cheap_Chip
-Slot 9: Iron_Plate
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Cheap_Chip |   | Iron_Plate |
+| Advanced_Chip | Iron_Plate |   |
+| Cheap_Chip |   | Iron_Plate |
 
+- Result: 
+- Quantity: 1
 
 800v Transmitter 
 **Crafting Grid**
-Slot 1: Advanced_Chip
-Slot 3: Iron_Plate
-Slot 4: Advanced_Chip
-Slot 5: Iron_Plate
-Slot 7: Advanced_Chip
-Slot 9: Iron_Plate
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Advanced_Chip |   | Iron_Plate |
+| Advanced_Chip | Iron_Plate |   |
+| Advanced_Chip |   | Iron_Plate |
 
+- Result: 
+- Quantity: 1
 
 \"\"TODO\"\": Finish
 

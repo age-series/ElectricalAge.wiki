@@ -17,14 +17,15 @@ them.
 
 **Lamp Supply** 
 **Crafting Grid**
-Slot 2: Iron_Ingot
-Slot 4: Iron_Ingot
-Slot 5: Copper_Ingot
-Slot 6: Iron_Ingot
-Slot 8: Iron_Ingot
-result: Lamp_Supply
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   | Iron_Ingot |   |
+| Iron_Ingot | Copper_Ingot | Iron_Ingot |
+|   | Iron_Ingot |   |
 
+- Result: Lamp_Supply
+- Quantity: 1
 
 ## Usage
 

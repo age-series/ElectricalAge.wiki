@@ -22,13 +22,16 @@ which have different purposes and degrees of efficiency.
 
 
 **Crafting Grid**
-Slot 2: Glass_Pane
-Slot 4: Glass_Pane
-Slot 5: Tungsten_Ingot
-Slot 6: Glass_Pane
-Slot 8: Copper_Cable
-result: 50V_Incandescent_Light_Bulb
-number: 4
+
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   | Glass_Pane |   |
+| Glass_Pane | Tungsten_Ingot | Glass_Pane |
+|   | Copper_Cable |   |
+
+- Result: 50V_Incandescent_Light_Bulb
+- Quantity: 4
+
 
 
 
@@ -42,13 +45,16 @@ number: 4
 
 
 **Crafting Grid**
-Slot 2: Glass_Pane
-Slot 4: Glass_Pane
-Slot 5: Tungsten_Ingot
-Slot 6: Glass_Pane
-Slot 8: Low_Voltage_Cable
-result: 50V_Incandescent_Light_Bulb
-number: 4
+
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   | Glass_Pane |   |
+| Glass_Pane | Tungsten_Ingot | Glass_Pane |
+|   | Low_Voltage_Cable |   |
+
+- Result: 50V_Incandescent_Light_Bulb
+- Quantity: 4
+
 
 
 
@@ -62,13 +68,16 @@ number: 4
 
 
 **Crafting Grid**
-Slot 2: Glass_Pane
-Slot 4: Glass_Pane
-Slot 5: Tungsten_Ingot
-Slot 6: Glass_Pane
-Slot 8: Medium_Voltage_Cable
-result: 200V_Incandescent_Light_Bulb
-number: 4
+
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   | Glass_Pane |   |
+| Glass_Pane | Tungsten_Ingot | Glass_Pane |
+|   | Medium_Voltage_Cable |   |
+
+- Result: 200V_Incandescent_Light_Bulb
+- Quantity: 4
+
 
 
 
@@ -82,13 +91,16 @@ number: 4
 
 
 **Crafting Grid**
-Slot 2: Glass_Pane
-Slot 4: Glass_Pane
-Slot 5: Coal
-Slot 6: Glass_Pane
-Slot 8: Copper_Cable
-result: 50V_Carbon_Incandescent_Light_Bulb
-number: 4
+
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   | Glass_Pane |   |
+| Glass_Pane | Coal | Glass_Pane |
+|   | Copper_Cable |   |
+
+- Result: 50V_Carbon_Incandescent_Light_Bulb
+- Quantity: 4
+
 
 
 
@@ -102,13 +114,16 @@ number: 4
 
 
 **Crafting Grid**
-Slot 2: Glass_Pane
-Slot 4: Glass_Pane
-Slot 5: Coal
-Slot 6: Glass_Pane
-Slot 8: Low_Voltage_Cable
-result: 50V_Carbon_Incandescent_Light_Bulb
-number: 4
+
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   | Glass_Pane |   |
+| Glass_Pane | Coal | Glass_Pane |
+|   | Low_Voltage_Cable |   |
+
+- Result: 50V_Carbon_Incandescent_Light_Bulb
+- Quantity: 4
+
 
 
 
@@ -122,13 +137,16 @@ number: 4
 
 
 **Crafting Grid**
-Slot 2: Glass_Pane
-Slot 4: Glass_Pane
-Slot 5: Glowstone
-Slot 6: Glass_Pane
-Slot 8: Copper_Cable
-result: Economic_Light_Bulb
-number: 4
+
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   | Glass_Pane |   |
+| Glass_Pane | Glowstone | Glass_Pane |
+|   | Copper_Cable |   |
+
+- Result: Economic_Light_Bulb
+- Quantity: 4
+
 
 
 
@@ -142,13 +160,16 @@ number: 4
 
 
 **Crafting Grid**
-Slot 2: Glass_Pane
-Slot 4: Glass_Pane
-Slot 5: Glowstone
-Slot 6: Glass_Pane
-Slot 8: Low_Voltage_Cable
-result: Economic_Light_Bulb
-number: 4
+
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   | Glass_Pane |   |
+| Glass_Pane | Glowstone | Glass_Pane |
+|   | Low_Voltage_Cable |   |
+
+- Result: Economic_Light_Bulb
+- Quantity: 4
+
 
 
 
@@ -162,13 +183,16 @@ number: 4
 
 
 **Crafting Grid**
-Slot 2: Glass_Pane
-Slot 4: Glass_Pane
-Slot 5: Glowstone
-Slot 6: Glass_Pane
-Slot 8: Medium_Voltage_Cable
-result: Economic_Light_Bulb
-number: 4
+
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   | Glass_Pane |   |
+| Glass_Pane | Glowstone | Glass_Pane |
+|   | Medium_Voltage_Cable |   |
+
+- Result: Economic_Light_Bulb
+- Quantity: 4
+
 
 
 
@@ -182,17 +206,16 @@ number: 4
 
 
 **Crafting Grid**
-Slot 1: Glass_Pane
-Slot 2: Glass_Pane
-Slot 3: Glass_Pane
-Slot 4: Tungsten_Ingot
-Slot 5: Tungsten_Ingot
-Slot 6: Tungsten_Ingot
-Slot 7: Glass_Pane
-Slot 8: Low_Voltage_Cable
-Slot 9: Glass_Pane
-result: Farming_Lamp
-number: 2
+
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Glass_Pane | Glass_Pane | Glass_Pane |
+| Tungsten_Ingot | Tungsten_Ingot | Tungsten_Ingot |
+| Glass_Pane | Low_Voltage_Cable | Glass_Pane |
+
+- Result: Farming_Lamp
+- Quantity: 2
+
 
 
 
@@ -206,17 +229,16 @@ number: 2
 
 
 **Crafting Grid**
-Slot 1: Glass_Pane
-Slot 2: Glass_Pane
-Slot 3: Glass_Pane
-Slot 4: Tungsten_Ingot
-Slot 5: Tungsten_Ingot
-Slot 6: Tungsten_Ingot
-Slot 7: Glass_Pane
-Slot 8: Medium_Voltage_Cable
-Slot 9: Glass_Pane
-result: Farming_Lamp
-number: 2
+
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Glass_Pane | Glass_Pane | Glass_Pane |
+| Tungsten_Ingot | Tungsten_Ingot | Tungsten_Ingot |
+| Glass_Pane | Medium_Voltage_Cable | Glass_Pane |
+
+- Result: Farming_Lamp
+- Quantity: 2
+
 
 
 
@@ -230,15 +252,16 @@ number: 2
 
 
 **Crafting Grid**
-Slot 1: Glass_Pane
-Slot 2: Glass_Pane
-Slot 3: Glass_Pane
-Slot 4: Silicon_Ingot
-Slot 5: Silicon_Ingot
-Slot 6: Silicon_Ingot
-Slot 8: Low_Voltage_Cable
-result: LED_Bulb
-number: 2
+
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Glass_Pane | Glass_Pane | Glass_Pane |
+| Silicon_Ingot | Silicon_Ingot | Silicon_Ingot |
+|   | Low_Voltage_Cable |   |
+
+- Result: LED_Bulb
+- Quantity: 2
+
 
 
 
@@ -252,15 +275,16 @@ number: 2
 
 
 **Crafting Grid**
-Slot 1: Glass_Pane
-Slot 2: Glass_Pane
-Slot 3: Glass_Pane
-Slot 4: Silicon_Ingot
-Slot 5: Silicon_Ingot
-Slot 6: Silicon_Ingot
-Slot 8: Medium_Voltage_Cable
-result: LED_Bulb
-number: 2
+
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Glass_Pane | Glass_Pane | Glass_Pane |
+| Silicon_Ingot | Silicon_Ingot | Silicon_Ingot |
+|   | Medium_Voltage_Cable |   |
+
+- Result: LED_Bulb
+- Quantity: 2
+
 
 
 

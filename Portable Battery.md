@@ -22,16 +22,15 @@ It can be charged in [Battery Charger](Battery_Charger.md).
 
 
 **Crafting Grid**
-Slot 2: Iron_Ingot
-Slot 4: Iron_Ingot
-Slot 5: Lead_Ingot
-Slot 6: Iron_Ingot
-Slot 7: Iron_Ingot
-Slot 8: Lead_Ingot
-Slot 9: Iron_Ingot
-result: Portable_Battery
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   | Iron_Ingot |   |
+| Iron_Ingot | Lead_Ingot | Iron_Ingot |
+| Iron_Ingot | Lead_Ingot | Iron_Ingot |
 
+- Result: Portable_Battery
+- Quantity: 1
 
 ### Portable Battery Pack
 
@@ -41,12 +40,15 @@ result: Portable_Battery
 
 
 **Crafting Grid**
-Slot 1: Portable_Battery
-Slot 2: Portable_Battery
-Slot 3: Portable_Battery
-result: Portable_Battery_Pack
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Portable_Battery | Portable_Battery | Portable_Battery |
+|   |   |   |
+|   |   |   |
 
+- Result: Portable_Battery_Pack
+- Quantity: 1
 
 ## See also
 

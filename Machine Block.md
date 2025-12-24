@@ -9,15 +9,13 @@ renewable: No
 
 **Machine Block** 
 **Crafting Grid**
-Slot 1: Iron Ingot
-Slot 2: Iron Ingot
-Slot 3: Iron Ingot
-Slot 4: Iron Ingot
-Slot 5: Copper Cable
-Slot 6: Iron Ingot
-Slot 7: Iron Ingot
-Slot 8: Iron Ingot
-Slot 9: Iron Ingot
-result: Machine Block
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Iron Ingot | Iron Ingot | Iron Ingot |
+| Iron Ingot | Copper Cable | Iron Ingot |
+| Iron Ingot | Iron Ingot | Iron Ingot |
+
+- Result: Machine Block
+- Quantity: 1
 

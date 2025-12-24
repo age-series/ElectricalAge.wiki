@@ -20,14 +20,15 @@ signal for a short period.
 
 
 **Crafting Grid**
-Slot 2: Signal_Antenna
-Slot 5: Redstone
-Slot 7: Iron_Ingot
-Slot 8: Cheap_Chip
-Slot 9: Iron_Ingot
-result: Signal_Transmitter
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   | Signal_Antenna |   |
+|   | Redstone |   |
+| Iron_Ingot | Cheap_Chip | Iron_Ingot |
 
+- Result: Signal_Transmitter
+- Quantity: 1
 
 ## See also
 

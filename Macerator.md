@@ -20,33 +20,26 @@ The macerator is a [machine](machine.md) that grinds things.
 
 
 **Crafting Grid**
-Slot 1: Iron_Ingot
-Slot 2: Redstone
-Slot 3: Iron_Ingot
-Slot 4: Flint
-Slot 5: Machine_Block
-Slot 6: Flint
-Slot 7: Iron_Ingot
-Slot 8: Electrical_Motor
-Slot 9: Iron_Ingot
-result: 50V_Macerator
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Iron_Ingot | Redstone | Iron_Ingot |
+| Flint | Machine_Block | Flint |
+| Iron_Ingot | Electrical_Motor | Iron_Ingot |
 
-
+- Result: 50V_Macerator
+- Quantity: 1
 
 **Crafting Grid**
-Slot 1: Alloy_Ingot
-Slot 2: Advanced_Chip
-Slot 3: Alloy_Ingot
-Slot 4: Diamond
-Slot 5: Advanced_Machine_Block
-Slot 6: Diamond
-Slot 7: Alloy_Ingot
-Slot 8: Advanced_Electrical_Motor
-Slot 9: Alloy_Ingot
-result: 200V_Macerator
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Alloy_Ingot | Advanced_Chip | Alloy_Ingot |
+| Diamond | Advanced_Machine_Block | Diamond |
+| Alloy_Ingot | Advanced_Electrical_Motor | Alloy_Ingot |
 
+- Result: 200V_Macerator
+- Quantity: 1
 
 # Recipes
 

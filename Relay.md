@@ -24,85 +24,70 @@ cables.
 
 
 **Crafting Grid**
-Slot 1: Glass_Pane
-Slot 2: Glass_Pane
-Slot 3: Glass_Pane
-Slot 4: Iron_Ingot
-Slot 5: Copper_Cable
-Slot 6: Iron_Ingot
-Slot 7: Signal_Cable
-Slot 8: Redstone
-Slot 9: Signal_Cable
-result: Signal_Relay
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Glass_Pane | Glass_Pane | Glass_Pane |
+| Iron_Ingot | Copper_Cable | Iron_Ingot |
+| Signal_Cable | Redstone | Signal_Cable |
 
+- Result: Signal_Relay
+- Quantity: 1
 
 ### Low Voltage Relay
 
 
 **Crafting Grid**
-Slot 1: Glass_Pane
-Slot 2: Glass_Pane
-Slot 3: Glass_Pane
-Slot 4: Iron_Ingot
-Slot 5: Copper_Cable
-Slot 6: Iron_Ingot
-Slot 7: Low_Voltage_Cable
-Slot 8: Redstone
-Slot 9: Low_Voltage_Cable
-result: Low_Voltage_Relay
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Glass_Pane | Glass_Pane | Glass_Pane |
+| Iron_Ingot | Copper_Cable | Iron_Ingot |
+| Low_Voltage_Cable | Redstone | Low_Voltage_Cable |
 
+- Result: Low_Voltage_Relay
+- Quantity: 1
 
 ### Medium Voltage Relay
 
 
 **Crafting Grid**
-Slot 1: Glass_Pane
-Slot 2: Glass_Pane
-Slot 3: Glass_Pane
-Slot 4: Iron_Ingot
-Slot 5: Copper_Cable
-Slot 6: Iron_Ingot
-Slot 7: Medium_Voltage_Cable
-Slot 8: Redstone
-Slot 9: Medium_Voltage_Cable
-result: Medium_Voltage_Relay
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Glass_Pane | Glass_Pane | Glass_Pane |
+| Iron_Ingot | Copper_Cable | Iron_Ingot |
+| Medium_Voltage_Cable | Redstone | Medium_Voltage_Cable |
 
+- Result: Medium_Voltage_Relay
+- Quantity: 1
 
 ### High Voltage Relay
 
 
 **Crafting Grid**
-Slot 1: Glass_Pane
-Slot 2: Glass_Pane
-Slot 3: Glass_Pane
-Slot 4: Iron_Ingot
-Slot 5: Copper_Cable
-Slot 6: Iron_Ingot
-Slot 7: High_Voltage_Cable
-Slot 8: Redstone
-Slot 9: High_Voltage_Cable
-result: High_Voltage_Relay
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Glass_Pane | Glass_Pane | Glass_Pane |
+| Iron_Ingot | Copper_Cable | Iron_Ingot |
+| High_Voltage_Cable | Redstone | High_Voltage_Cable |
 
+- Result: High_Voltage_Relay
+- Quantity: 1
 
 ### Very High Voltage Relay
 
 
 **Crafting Grid**
-Slot 1: Glass_Pane
-Slot 2: Glass_Pane
-Slot 3: Glass_Pane
-Slot 4: Iron_Ingot
-Slot 5: Copper_Cable
-Slot 6: Iron_Ingot
-Slot 7: Very_High_Voltage_Cable
-Slot 8: Redstone
-Slot 9: Very_High_Voltage_Cable
-result: Very_High_Voltage_Relay
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Glass_Pane | Glass_Pane | Glass_Pane |
+| Iron_Ingot | Copper_Cable | Iron_Ingot |
+| Very_High_Voltage_Cable | Redstone | Very_High_Voltage_Cable |
 
+- Result: Very_High_Voltage_Relay
+- Quantity: 1
 
 **Category:** Blocks **Category:** Signal

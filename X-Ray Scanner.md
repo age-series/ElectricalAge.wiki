@@ -18,18 +18,15 @@ you\'re planing on using the scanner for a prolonged duration.
 
 
 **Crafting Grid**
-Slot 1: Iron_Ingot
-Slot 2: Glass_Pane
-Slot 3: Iron_Ingot
-Slot 4: Iron_Ingot
-Slot 5: Advanced_Chip
-Slot 6: Iron_Ingot
-Slot 7: Iron_Ingot
-Slot 8: Portable_Battery
-Slot 9: Iron_Ingot
-result: X-Ray_Scanner
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Iron_Ingot | Glass_Pane | Iron_Ingot |
+| Iron_Ingot | Advanced_Chip | Iron_Ingot |
+| Iron_Ingot | Portable_Battery | Iron_Ingot |
 
+- Result: X-Ray_Scanner
+- Quantity: 1
 
 ## How to charge the X-Ray Scanner
 

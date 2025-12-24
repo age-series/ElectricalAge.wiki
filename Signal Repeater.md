@@ -13,16 +13,15 @@ signal range up to 32 blocks from the repeater.
 
 
 **Crafting Grid**
-Slot 1: Signal_Antenna
-Slot 3: Signal_Antenna
-Slot 4: Redstone
-Slot 6: Redstone
-Slot 7: Iron_Ingot
-Slot 8: Cheap_Chip
-Slot 9: Iron_Ingot
-result: Signal_Repeater
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Signal_Antenna |   | Signal_Antenna |
+| Redstone |   | Redstone |
+| Iron_Ingot | Cheap_Chip | Iron_Ingot |
 
+- Result: Signal_Repeater
+- Quantity: 1
 
 ## See also
 

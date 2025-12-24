@@ -12,14 +12,15 @@ of items and blocks in Electrical Age.
 
 
 **Crafting Grid**
-Slot 2: Redstone
-Slot 4: Redstone
-Slot 5: Silicon_Ingot
-Slot 6: Redstone
-Slot 8: Redstone
-result: Cheap_Chip
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   | Redstone |   |
+| Redstone | Silicon_Ingot | Redstone |
+|   | Redstone |   |
 
+- Result: Cheap_Chip
+- Quantity: 1
 
 The **Cheap Chip** is used in 35 different crafting recipes at the time
 of writing this page and is a very vital component of progression in

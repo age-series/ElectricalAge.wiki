@@ -13,32 +13,27 @@ The **Alarm** is used to alert a player by using a signal.
 
 **Standard Alarm** 
 **Crafting Grid**
-Slot 1: Note_Block
-Slot 2: Redstone_Torch
-Slot 3: Note_Block
-Slot 4: Iron_Cable
-Slot 5: Signal_Cable
-Slot 6: Iron_Cable
-Slot 7: Iron_Cable
-Slot 8: Iron_Cable
-Slot 9: Iron_Cable
-result: Standard_Alarm
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Note_Block | Redstone_Torch | Note_Block |
+| Iron_Cable | Signal_Cable | Iron_Cable |
+| Iron_Cable | Iron_Cable | Iron_Cable |
+
+- Result: Standard_Alarm
+- Quantity: 1
 
 **Nuclear Alarm** 
 **Crafting Grid**
-Slot 1: Iron_Cable
-Slot 2: Redstone_Torch
-Slot 3: Iron_Cable
-Slot 4: Iron_Cable
-Slot 5: Note_Block
-Slot 6: Iron_Cable
-Slot 7: Iron_Cable
-Slot 8: Signal_Cable
-Slot 9: Iron_Cable
-result: Nuclear_Alarm
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Iron_Cable | Redstone_Torch | Iron_Cable |
+| Iron_Cable | Note_Block | Iron_Cable |
+| Iron_Cable | Signal_Cable | Iron_Cable |
 
+- Result: Nuclear_Alarm
+- Quantity: 1
 
 ## Usage
 

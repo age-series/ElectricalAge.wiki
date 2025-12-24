@@ -10,15 +10,15 @@ stackable: Yes(64)
 
 **Electrical Motor** 
 **Crafting Grid**
-Slot 2: Low_Voltage_Cable
-Slot 4: Iron_Cable
-Slot 5: Iron_Cable
-Slot 6: Iron_Cable
-Slot 7: Low_Voltage_Cable
-Slot 9: Low_Voltage_Cable
-result: Electrical Motor
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   | Low_Voltage_Cable |   |
+| Iron_Cable | Iron_Cable | Iron_Cable |
+| Low_Voltage_Cable |   | Low_Voltage_Cable |
 
+- Result: Electrical Motor
+- Quantity: 1
 
 ## Usage
 

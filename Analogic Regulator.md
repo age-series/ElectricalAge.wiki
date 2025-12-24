@@ -5,13 +5,15 @@ in certain machines to control them.
 
 **Analogic Regulator** 
 **Crafting Grid**
-Slot 1: Redstone
-Slot 3: Redstone
-Slot 5: Cheap Chip
-Slot 8: Iron Ingot
-result: Analogic Regulator
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Redstone |   | Redstone |
+|   | Cheap Chip |   |
+|   | Iron Ingot |   |
 
+- Result: Analogic Regulator
+- Quantity: 1
 
 ## Usage
 

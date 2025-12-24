@@ -14,64 +14,83 @@ combination of each needs to be used to transmit power effectively.
 
 **Low Voltage Cable** 
 **Crafting Grid**
-Slot 1: Rubber
-Slot 2: Rubber
-Slot 3: Rubber
-Slot 4: Copper_Ingot
-Slot 5: Copper_Ingot
-Slot 6: Copper_Ingot
-Slot 7: Rubber
-Slot 8: Rubber
-Slot 9: Rubber
-result: Low_Voltage_Cable
-number: 6
+
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Rubber | Rubber | Rubber |
+| Copper_Ingot | Copper_Ingot | Copper_Ingot |
+| Rubber | Rubber | Rubber |
+
+- Result: Low_Voltage_Cable
+- Quantity: 6
+
 
 
 
 **Crafting Grid**
-Slot 1: Rubber
-Slot 4: Copper_Cable
-Slot 7: Copper_Cable
-result: Low_Voltage_Cable
-number: 2
+
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Rubber |   |   |
+| Copper_Cable |   |   |
+| Copper_Cable |   |   |
+
+- Result: Low_Voltage_Cable
+- Quantity: 2
+
 
  **Medium Voltage Cable**
 
 **Crafting Grid**
-Slot 1: Rubber
-Slot 4: Low_Voltage_Cable
-result: Medium_Voltage_Cable
+
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Rubber |   |   |
+| Low_Voltage_Cable |   |   |
+|   |   |   |
+
+- Result: Medium_Voltage_Cable
+- Quantity: 1
 
  **High Voltage Cable**
 
 **Crafting Grid**
-Slot 1: Rubber
-Slot 4: Medium_Voltage_Cable
-result: High_Voltage_Cable
+
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Rubber |   |   |
+| Medium_Voltage_Cable |   |   |
+|   |   |   |
+
+- Result: High_Voltage_Cable
+- Quantity: 1
 
  **Very High Voltage Cable**
 
 **Crafting Grid**
-Slot 1: Rubber
-Slot 2: Rubber
-Slot 3: Rubber
-Slot 4: Alloy_Ingot
-Slot 5: Alloy_Ingot
-Slot 6: Alloy_Ingot
-Slot 7: Rubber
-Slot 8: Rubber
-Slot 9: Rubber
-result: Very_High_Voltage_Cable
-number: 6
+
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Rubber | Rubber | Rubber |
+| Alloy_Ingot | Alloy_Ingot | Alloy_Ingot |
+| Rubber | Rubber | Rubber |
+
+- Result: Very_High_Voltage_Cable
+- Quantity: 6
+
 
  **Creative cable**
 
 **Crafting Grid**
-Slot 2: Synthetic_Diamond
-Slot 5: Unreleasedium
-result: Creative_Cable
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   | Synthetic_Diamond |   |
+|   | Unreleasedium |   |
+|   |   |   |
 
+- Result: Creative_Cable
+- Quantity: 1
 
 ## Usage
 

@@ -5,12 +5,16 @@ Ingots](Alloy_Ingot.md).
 
 
 **Crafting Grid**
-Slot 1: Iron_Dust
-Slot 2: Iron_Dust
-Slot 4: Coal_Dust
-Slot 5: Tungsten_Dust
-result: Alloy_Dust
-number: 2
+
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Iron_Dust | Iron_Dust |   |
+| Coal_Dust | Tungsten_Dust |   |
+|   |   |   |
+
+- Result: Alloy_Dust
+- Quantity: 2
+
 
 
 

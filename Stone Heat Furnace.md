@@ -17,18 +17,15 @@ typically used to create a heat gradient for [Turbine](Heat_Turbine.md).
 
 **Stone Heat Furnace** 
 **Crafting Grid**
-Slot 1: Stone
-Slot 2: Stone
-Slot 3: Stone
-Slot 4: Stone
-Slot 5: Combustion Chamber
-Slot 6: Stone
-Slot 7: Stone
-Slot 8: Copper Thermal Cable
-Slot 9: Stone
-result: Stone Heat Furnace
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Stone | Stone | Stone |
+| Stone | Combustion Chamber | Stone |
+| Stone | Copper Thermal Cable | Stone |
 
+- Result: Stone Heat Furnace
+- Quantity: 1
 
 ## Interface
 

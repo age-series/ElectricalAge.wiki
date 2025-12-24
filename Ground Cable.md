@@ -17,13 +17,14 @@ in a network.
 
 **Ground Cable** 
 **Crafting Grid**
-Slot 2: Copper_Cable
-Slot 5: Copper_Cable
-Slot 7: Copper_Cable
-Slot 8: Copper_Cable
-Slot 9: Copper_Cable
-result: Ground_Cable
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   | Copper_Cable |   |
+|   | Copper_Cable |   |
+| Copper_Cable | Copper_Cable | Copper_Cable |
 
+- Result: Ground_Cable
+- Quantity: 1
 
 **Category:** Blocks

@@ -15,14 +15,15 @@ of different voltages.
 
 **Hub** 
 **Crafting Grid**
-Slot 1: Iron_Ignot
-Slot 3: Iron_Ignot
-Slot 5: Copper_Cable
-Slot 7: Iron_Ignot
-Slot 9: Iron_Ignot
-result: Hub
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Iron_Ignot |   | Iron_Ignot |
+|   | Copper_Cable |   |
+| Iron_Ignot |   | Iron_Ignot |
 
+- Result: Hub
+- Quantity: 1
 
 ## Usage
 

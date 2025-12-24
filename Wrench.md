@@ -11,13 +11,15 @@ stackable: Yes (64)
 Wrench could be crafting using this recipe:
 **Wrench** 
 **Crafting Grid**
-Slot 2: Iron_Cable
-Slot 4: Iron_Cable
-Slot 5: Iron_Cable
-Slot 9: Iron_Cable
-result: Wrench
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   | Iron_Cable |   |
+| Iron_Cable | Iron_Cable |   |
+|   |   | Iron_Cable |
 
+- Result: Wrench
+- Quantity: 1
 
 ## Usage
 
@@ -33,10 +35,13 @@ now connects only with wires of same color.
 Also is used to craft **[Config Copy
 Tool](Config_Copy_Tool.md)** 
 **Crafting Grid**
-Slot 1: Wrench
-Slot 2: Redstone
-Slot 4: Redstone
-Slot 5: Advanced Circuit
-result: Config Copy Tool
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Wrench | Redstone |   |
+| Redstone | Advanced Circuit |   |
+|   |   |   |
+
+- Result: Config Copy Tool
+- Quantity: 1
 

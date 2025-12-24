@@ -64,18 +64,15 @@ connect it in serial-parallel to produce more voltage and more power.
 
 
 **Crafting Grid**
-Slot 1: Iron_Ingot
-Slot 2: Iron_Ingot
-Slot 3: Iron_Ingot
-Slot 4: Low_Voltage_Cable
-Slot 5: Silicon_Plate
-Slot 6: Low_Voltage_Cable
-Slot 7: Iron_Ingot
-Slot 8: Iron_Ingot
-Slot 9: Iron_Ingot
-result: Solar_Panel
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Iron_Ingot | Iron_Ingot | Iron_Ingot |
+| Low_Voltage_Cable | Silicon_Plate | Low_Voltage_Cable |
+| Iron_Ingot | Iron_Ingot | Iron_Ingot |
 
+- Result: Solar_Panel
+- Quantity: 1
 
 ### Small Rotating Solar Panel
 
@@ -85,14 +82,15 @@ result: Solar_Panel
 
 
 **Crafting Grid**
-Slot 1: Iron_Ingot
-Slot 2: Solar_Panel
-Slot 3: Iron_Ingot
-Slot 4: Iron_Ingot
-Slot 6: Iron_Ingot
-result: Rotating_Solar_Panel
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Iron_Ingot | Solar_Panel | Iron_Ingot |
+| Iron_Ingot |   | Iron_Ingot |
+|   |   |   |
 
+- Result: Rotating_Solar_Panel
+- Quantity: 1
 
 TODO: Add 200v panels
 

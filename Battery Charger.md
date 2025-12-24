@@ -36,18 +36,15 @@ boosters](Machine_Booster.md) per device is 5.
 
 
 **Crafting Grid**
-Slot 1: Redstone
-Slot 2: Iron_Ingot
-Slot 3: Redstone
-Slot 4: Iron_Ingot
-Slot 5: Iron_Ingot
-Slot 6: Iron_Ingot
-Slot 7: Redstone
-Slot 8: Low_Voltage_Cable
-Slot 9: Redstone
-result: Battery_Charger
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Redstone | Iron_Ingot | Redstone |
+| Iron_Ingot | Iron_Ingot | Iron_Ingot |
+| Redstone | Low_Voltage_Cable | Redstone |
 
+- Result: Battery_Charger
+- Quantity: 1
 
 ### 50 V Battery Charger
 
@@ -55,18 +52,15 @@ result: Battery_Charger
 
 
 **Crafting Grid**
-Slot 1: Redstone
-Slot 2: Iron_Ingot
-Slot 3: Redstone
-Slot 4: Iron_Ingot
-Slot 5: Cheap_Chip
-Slot 6: Iron_Ingot
-Slot 7: Redstone
-Slot 8: Low_Voltage_Cable
-Slot 9: Redstone
-result: Battery_Charger
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Redstone | Iron_Ingot | Redstone |
+| Iron_Ingot | Cheap_Chip | Iron_Ingot |
+| Redstone | Low_Voltage_Cable | Redstone |
 
+- Result: Battery_Charger
+- Quantity: 1
 
 ### 200V Battery Charger
 
@@ -74,18 +68,15 @@ result: Battery_Charger
 
 
 **Crafting Grid**
-Slot 1: Redstone
-Slot 2: Iron_Ingot
-Slot 3: Redstone
-Slot 4: Iron_Ingot
-Slot 5: Advanced_Chip
-Slot 6: Iron_Ingot
-Slot 7: Redstone
-Slot 8: Medium_Voltage_Cable
-Slot 9: Redstone
-result: Battery_Charger
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Redstone | Iron_Ingot | Redstone |
+| Iron_Ingot | Advanced_Chip | Iron_Ingot |
+| Redstone | Medium_Voltage_Cable | Redstone |
 
+- Result: Battery_Charger
+- Quantity: 1
 
 ## See also
 

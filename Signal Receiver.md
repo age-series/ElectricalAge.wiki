@@ -64,13 +64,15 @@ You can use this mode to control one [Relay](Relay.md) by multiple
 
 
 **Crafting Grid**
-Slot 2: Signal_Antenna
-Slot 4: Iron_Ingot
-Slot 5: Cheap_Chip
-Slot 6: Iron_Ingot
-result: Signal_Receiver
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   | Signal_Antenna |   |
+| Iron_Ingot | Cheap_Chip | Iron_Ingot |
+|   |   |   |
 
+- Result: Signal_Receiver
+- Quantity: 1
 
 ## See also
 

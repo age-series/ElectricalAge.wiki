@@ -37,18 +37,15 @@ loggers store 128 data points.
 
 
 **Crafting Grid**
-Slot 1: Rubber
-Slot 2: Rubber
-Slot 3: Rubber
-Slot 4: Rubber
-Slot 5: Glass_Pane
-Slot 6: Rubber
-Slot 7: Rubber
-Slot 8: Cheap_Chip
-Slot 9: Rubber
-result: Data_Logger
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Rubber | Rubber | Rubber |
+| Rubber | Glass_Pane | Rubber |
+| Rubber | Cheap_Chip | Rubber |
 
+- Result: Data_Logger
+- Quantity: 1
 
 ## See also
 

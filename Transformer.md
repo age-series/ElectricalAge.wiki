@@ -53,14 +53,15 @@ and according to above formula, the voltage will be **200V**.\
 
 
 **Crafting Grid**
-Slot 1: Copper_Cable
-Slot 3: Copper_Cable
-Slot 4: Iron_Ingot
-Slot 5: Iron_Ingot
-Slot 6: Iron_Ingot
-result: Transformer
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Copper_Cable |   | Copper_Cable |
+| Iron_Ingot | Iron_Ingot | Iron_Ingot |
+|   |   |   |
 
+- Result: Transformer
+- Quantity: 1
 
 ## See also
 

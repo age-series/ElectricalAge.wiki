@@ -12,12 +12,15 @@ speed.
 
 
 **Crafting Grid**
-Slot 1: Electrical_Motor
-Slot 4: Advanced_Chip
-Slot 7: Electrical_Motor
-result: Machine_Booster
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Electrical_Motor |   |   |
+| Advanced_Chip |   |   |
+| Electrical_Motor |   |   |
 
+- Result: Machine_Booster
+- Quantity: 1
 
 ## Usage
 

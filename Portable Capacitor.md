@@ -22,18 +22,15 @@ It can be charged in [Battery Charger](Battery_Charger.md).
 
 
 **Crafting Grid**
-Slot 1: Rubber
-Slot 2: Copper_Plate
-Slot 3: Rubber
-Slot 4: Copper_Cable
-Slot 5: Redstone
-Slot 6: Copper_Cable
-Slot 7: Rubber
-Slot 8: Copper_Plate
-Slot 9: Rubber
-result: Portable_Capacitor
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Rubber | Copper_Plate | Rubber |
+| Copper_Cable | Redstone | Copper_Cable |
+| Rubber | Copper_Plate | Rubber |
 
+- Result: Portable_Capacitor
+- Quantity: 1
 
 ### Portable Capacitor Pack
 
@@ -43,12 +40,15 @@ result: Portable_Capacitor
 
 
 **Crafting Grid**
-Slot 1: Portable_Capacitor
-Slot 2: Portable_Capacitor
-Slot 3: Portable_Capacitor
-result: Portable_Capacitor_Pack
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Portable_Capacitor | Portable_Capacitor | Portable_Capacitor |
+|   |   |   |
+|   |   |   |
 
+- Result: Portable_Capacitor_Pack
+- Quantity: 1
 
 ## See also
 

@@ -14,13 +14,15 @@ It improves heat up speed of the furnace.
 
 **Combustion Chamber** 
 **Crafting Grid**
-Slot 2: Stone
-Slot 4: Stone
-Slot 6: Stone
-Slot 8: Stone
-result: Combustion_Chamber
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   | Stone |   |
+| Stone |   | Stone |
+|   | Stone |   |
 
+- Result: Combustion_Chamber
+- Quantity: 1
 
 ## Usage
 

@@ -17,12 +17,15 @@ being drawn into the network. Due to the fact they require an
 
 **Hub** 
 **Crafting Grid**
-Slot 1: Overvoltage_Protection_Chip
-Slot 2: High_Voltage_Relay
-Slot 3: Overheating_Protection_Chip
-result: Electrical_Breaker
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Overvoltage_Protection_Chip | High_Voltage_Relay | Overheating_Protection_Chip |
+|   |   |   |
+|   |   |   |
 
+- Result: Electrical_Breaker
+- Quantity: 1
 
 ## Usage
 

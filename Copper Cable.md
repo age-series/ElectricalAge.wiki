@@ -1,8 +1,12 @@
 Just a crafting material 
 **Crafting Grid**
-Slot 4: Copper_Ingot
-Slot 5: Copper_Ingot
-Slot 6: Copper_Ingot
-result: Copper_Cable
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   |   |   |
+| Copper_Ingot | Copper_Ingot | Copper_Ingot |
+|   |   |   |
+
+- Result: Copper_Cable
+- Quantity: 1
 

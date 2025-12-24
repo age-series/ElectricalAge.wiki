@@ -17,16 +17,15 @@ transportation machine is still very useful, regardless.
 
 
 **Crafting Grid**
-Slot 1: Advanced_Chip
-Slot 2: Advanced_Machine_Block
-Slot 3: Advanced_Chip
-Slot 4: Advanced_Chip
-Slot 5: Advanced_Machine_Block
-Slot 6: Advanced_Chip
-Slot 8: Iron_Door
-result: Transportation_Machine
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Advanced_Chip | Advanced_Machine_Block | Advanced_Chip |
+| Advanced_Chip | Advanced_Machine_Block | Advanced_Chip |
+|   | Iron_Door |   |
 
+- Result: Transportation_Machine
+- Quantity: 1
 
 ## How it works
 

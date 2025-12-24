@@ -18,24 +18,27 @@ farms, traps, and numerous other applications.
 
 **Signal Cable** 
 **Crafting Grid**
-Slot 1: Rubber
-Slot 4: Iron_Cable
-result: Signal_Cable
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Rubber |   |   |
+| Iron_Cable |   |   |
+|   |   |   |
 
+- Result: Signal_Cable
+- Quantity: 1
 
 **Crafting Grid**
-Slot 1: Rubber
-Slot 2: Rubber
-Slot 3: Rubber
-Slot 4: Iron_Ingot
-Slot 5: Iron_Ingot
-Slot 6: Iron_Ingot
-Slot 7: Rubber
-Slot 8: Rubber
-Slot 9: Rubber
-result: Signal_Cable
-number: 6
+
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Rubber | Rubber | Rubber |
+| Iron_Ingot | Iron_Ingot | Iron_Ingot |
+| Rubber | Rubber | Rubber |
+
+- Result: Signal_Cable
+- Quantity: 6
+
 
 
 

@@ -20,33 +20,26 @@ The plate machine is used to hammer various ingots into plates.
 
 
 **Crafting Grid**
-Slot 1: Iron_Ingot
-Slot 2: Redstone
-Slot 3: Iron_Ingot
-Slot 4: Iron_Ingot
-Slot 5: Machine_Block
-Slot 6: Iron_Ingot
-Slot 7: Iron_Ingot
-Slot 8: Electrical_Motor
-Slot 9: Iron_Ingot
-result: 50V_Plate_Machine
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Iron_Ingot | Redstone | Iron_Ingot |
+| Iron_Ingot | Machine_Block | Iron_Ingot |
+| Iron_Ingot | Electrical_Motor | Iron_Ingot |
 
-
+- Result: 50V_Plate_Machine
+- Quantity: 1
 
 **Crafting Grid**
-Slot 1: Alloy_Plate
-Slot 2: Advanced_Chip
-Slot 3: Alloy_Plate
-Slot 4: Alloy_Plate
-Slot 5: Advanced_Machine_Block
-Slot 6: Alloy_Plate
-Slot 7: Alloy_Plate
-Slot 8: Advanced_Electrical_Motor
-Slot 9: Alloy_Plate
-result: 200V_Plate_Machine
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Alloy_Plate | Advanced_Chip | Alloy_Plate |
+| Alloy_Plate | Advanced_Machine_Block | Alloy_Plate |
+| Alloy_Plate | Advanced_Electrical_Motor | Alloy_Plate |
 
+- Result: 200V_Plate_Machine
+- Quantity: 1
 
 # Recipes
 

@@ -19,12 +19,15 @@ well as sunlight.
 
 
 **Crafting Grid**
-Slot 1: Daylightsensor
-Slot 2: Nether_Quartz
-Slot 3: RtV_Converter
-result: Light_Sensor
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Daylightsensor | Nether_Quartz | RtV_Converter |
+|   |   |   |
+|   |   |   |
 
+- Result: Light_Sensor
+- Quantity: 1
 
 ## See also
 

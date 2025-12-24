@@ -22,24 +22,25 @@ nearly impervious to overheating.
 
 **Copper Thermal Cable** 
 **Crafting Grid**
-Slot 1: Cobblestone
-Slot 2: Cobblestone
-Slot 3: Cobblestone
-Slot 4: Copper_Ingot
-Slot 5: Copper_Ingot
-Slot 6: Copper_Ingot
-Slot 7: Cobblestone
-Slot 8: Cobblestone
-Slot 9: Cobblestone
-result: Copper_Thermal_Cable
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Cobblestone | Cobblestone | Cobblestone |
+| Copper_Ingot | Copper_Ingot | Copper_Ingot |
+| Cobblestone | Cobblestone | Cobblestone |
 
+- Result: Copper_Thermal_Cable
+- Quantity: 1
 
 **Crafting Grid**
-Slot 1: Cobblestone
-Slot 4: Copper_Cable
-result: Copper_Thermal_Cable
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Cobblestone |   |   |
+| Copper_Cable |   |   |
+|   |   |   |
 
+- Result: Copper_Thermal_Cable
+- Quantity: 1
 
 **Category:** Blocks

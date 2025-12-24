@@ -14,16 +14,15 @@ stackable: Yes
 
 **Nixie Tube** 
 **Crafting Grid**
-Slot 2: Glass_Pane
-Slot 4: Glass_Pane
-Slot 5: Redstone
-Slot 6: Glass_Pane
-Slot 7: Iron_Cable
-Slot 8: Iron_Cable
-Slot 9: Iron_Cable
-result: Nixie_Tube
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   | Glass_Pane |   |
+| Glass_Pane | Redstone | Glass_Pane |
+| Iron_Cable | Iron_Cable | Iron_Cable |
 
+- Result: Nixie_Tube
+- Quantity: 1
 
 ## Usage
 

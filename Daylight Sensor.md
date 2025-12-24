@@ -17,11 +17,15 @@ The sensor works only with sunlight. It provides 50V (100%) at noon and
 
 
 **Crafting Grid**
-Slot 1: Daylightsensor
-Slot 2: RtV_Converter
-result: Daylight_Sensor
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Daylightsensor | RtV_Converter |   |
+|   |   |   |
+|   |   |   |
 
+- Result: Daylight_Sensor
+- Quantity: 1
 
 ## See also
 

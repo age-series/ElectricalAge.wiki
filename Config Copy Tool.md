@@ -10,13 +10,15 @@ stackable: Yes (64)
 
 Wrench could be crafting using this recipe: 
 **Crafting Grid**
-Slot 1: Wrench
-Slot 2: Redstone
-Slot 4: Redstone
-Slot 5: Advanced Circuit
-result: Config Copy Tool
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Wrench | Redstone |   |
+| Redstone | Advanced Circuit |   |
+|   |   |   |
 
+- Result: Config Copy Tool
+- Quantity: 1
 
 ## Usage
 

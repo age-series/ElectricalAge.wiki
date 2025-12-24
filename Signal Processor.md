@@ -14,18 +14,15 @@ tool: None
 
 **Signal Processor** 
 **Crafting Grid**
-Slot 1: Iron Ingot
-Slot 2: Signal Cable
-Slot 3: Iron Ingot
-Slot 4: Signal Cable
-Slot 5: Cheap Chip
-Slot 6: Signal Cable
-Slot 7: Iron Ingot
-Slot 8: Signal Cable
-Slot 9: Iron Ingot
-result: Signal Processor
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Iron Ingot | Signal Cable | Iron Ingot |
+| Signal Cable | Cheap Chip | Signal Cable |
+| Iron Ingot | Signal Cable | Iron Ingot |
 
+- Result: Signal Processor
+- Quantity: 1
 
 ## Purpose
 

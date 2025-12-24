@@ -22,17 +22,15 @@ Finally, a use for all of that lead!
 
 
 **Crafting Grid**
-Slot 1: Low_Voltage_Cable
-Slot 3: Low Voltage_Cable
-Slot 4: Lead_Ingot
-Slot 5: Lead_Ingot
-Slot 6: Lead_Ingot
-Slot 7: Lead_Ingot
-Slot 8: Lead_Ingot
-Slot 9: Lead_Ingot
-result: Cost_Oriented_Battery
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Low_Voltage_Cable |   | Low Voltage_Cable |
+| Lead_Ingot | Lead_Ingot | Lead_Ingot |
+| Lead_Ingot | Lead_Ingot | Lead_Ingot |
 
+- Result: Cost_Oriented_Battery
+- Quantity: 1
 
 ### Capacity Oriented Battery
 
@@ -40,18 +38,15 @@ Capacity oriented batteries are good for holding lots of charge.
 
 
 **Crafting Grid**
-Slot 1: Lead_Ingot
-Slot 2: Lead_Ingot
-Slot 3: Lead_Ingot
-Slot 4: Lead_Ingot
-Slot 5: Cost_Oriented_Battery
-Slot 6: Lead_Ingot
-Slot 7: Lead_Ingot
-Slot 8: Lead_Ingot
-Slot 9: Lead_Ingot
-result: Capacity_Oriented_Battery
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Lead_Ingot | Lead_Ingot | Lead_Ingot |
+| Lead_Ingot | Cost_Oriented_Battery | Lead_Ingot |
+| Lead_Ingot | Lead_Ingot | Lead_Ingot |
 
+- Result: Capacity_Oriented_Battery
+- Quantity: 1
 
 ### Voltage Oriented Battery
 
@@ -60,18 +55,15 @@ less).
 
 
 **Crafting Grid**
-Slot 1: Iron Ingot
-Slot 2: Iron_Ingot
-Slot 3: Iron_Ingot
-Slot 4: Iron_Ingot
-Slot 5: Cost_Oriented_Battery
-Slot 6: Iron_Ingot
-Slot 7: Iron_Ingot
-Slot 8: Iron_Ingot
-Slot 9: Iron_Ingot
-result: Voltage_Oriented_Battery
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Iron Ingot | Iron_Ingot | Iron_Ingot |
+| Iron_Ingot | Cost_Oriented_Battery | Iron_Ingot |
+| Iron_Ingot | Iron_Ingot | Iron_Ingot |
 
+- Result: Voltage_Oriented_Battery
+- Quantity: 1
 
 ### Current Oriented Battery
 
@@ -80,18 +72,15 @@ exploding), and can be (dis)charged quickly.
 
 
 **Crafting Grid**
-Slot 1: Copper Ingot
-Slot 2: Copper_Ingot
-Slot 3: Copper_Ingot
-Slot 4: Copper_Ingot
-Slot 5: Cost_Oriented_Battery
-Slot 6: Copper_Ingot
-Slot 7: Copper_Ingot
-Slot 8: Copper_Ingot
-Slot 9: Copper_Ingot
-result: Current_Oriented_Battery
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Copper Ingot | Copper_Ingot | Copper_Ingot |
+| Copper_Ingot | Cost_Oriented_Battery | Copper_Ingot |
+| Copper_Ingot | Copper_Ingot | Copper_Ingot |
 
+- Result: Current_Oriented_Battery
+- Quantity: 1
 
 ### Life Oriented Battery
 
@@ -99,14 +88,15 @@ Life oriented batteries will last longer than your typical battery.
 
 
 **Crafting Grid**
-Slot 1: Gold_Ingot
-Slot 3: Gold_Ingot
-Slot 5: Cost_Oriented_Battery
-Slot 7: Gold_Ingot
-Slot 9: Gold_Ingot
-result: Life_Oriented_Battery
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Gold_Ingot |   | Gold_Ingot |
+|   | Cost_Oriented_Battery |   |
+| Gold_Ingot |   | Gold_Ingot |
 
+- Result: Life_Oriented_Battery
+- Quantity: 1
 
 ### Single Use Battery
 
@@ -118,18 +108,15 @@ They can be made with coal or with charcoal
 
 
 **Crafting Grid**
-Slot 1: Coal
-Slot 2: Coal
-Slot 3: Coal
-Slot 4: Copper_Ingot
-Slot 5: Copper_Ingot
-Slot 6: Copper_Ingot
-Slot 7: Coal
-Slot 8: Coal
-Slot 9: Coal
-result: Single_Use_Battery
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Coal | Coal | Coal |
+| Copper_Ingot | Copper_Ingot | Copper_Ingot |
+| Coal | Coal | Coal |
 
+- Result: Single_Use_Battery
+- Quantity: 1
 
 ## Battery Charge Curves
 

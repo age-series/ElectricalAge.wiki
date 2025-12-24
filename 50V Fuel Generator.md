@@ -14,17 +14,15 @@ liquid fuel. Nominal voltage: 50v, Nominal power: 1.20K W
 
 **50v Fuel Generator** 
 **Crafting Grid**
-Slot 1: Iron Plate
-Slot 2: Iron Plate
-Slot 3: Iron Plate
-Slot 5: Machine Block
-Slot 6: Analogic Regulator
-Slot 7: Low Voltage Cable
-Slot 8: Electrical Motor
-Slot 9: Low Voltage Cable
-result: 50V Fuel Generator
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Iron Plate | Iron Plate | Iron Plate |
+|   | Machine Block | Analogic Regulator |
+| Low Voltage Cable | Electrical Motor | Low Voltage Cable |
 
+- Result: 50V Fuel Generator
+- Quantity: 1
 
 ## Usage
 

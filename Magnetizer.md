@@ -21,33 +21,26 @@ ferrous items into [magnets](magnet.md).
 
 
 **Crafting Grid**
-Slot 1: Iron_Ingot
-Slot 2: Redstone
-Slot 3: Iron_Ingot
-Slot 4: Electrical_Motor
-Slot 5: Machine_Block
-Slot 6: Electrical_Motor
-Slot 7: Iron_Ingot
-Slot 8: Iron_Ingot
-Slot 9: Iron_Ingot
-result: 50V_Magnetizer
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Iron_Ingot | Redstone | Iron_Ingot |
+| Electrical_Motor | Machine_Block | Electrical_Motor |
+| Iron_Ingot | Iron_Ingot | Iron_Ingot |
 
-
+- Result: 50V_Magnetizer
+- Quantity: 1
 
 **Crafting Grid**
-Slot 1: Alloy_Ingot
-Slot 2: Advanced_Chip
-Slot 3: Alloy_Ingot
-Slot 4: Advanced_Electrical_Motor
-Slot 5: Advanced_Machine_Block
-Slot 6: Advanced_Electrical_Motor
-Slot 7: Alloy_Ingot
-Slot 8: Alloy_Ingot
-Slot 9: Alloy_Ingot
-result: 200V_Magnetizer
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Alloy_Ingot | Advanced_Chip | Alloy_Ingot |
+| Advanced_Electrical_Motor | Advanced_Machine_Block | Advanced_Electrical_Motor |
+| Alloy_Ingot | Alloy_Ingot | Alloy_Ingot |
 
+- Result: 200V_Magnetizer
+- Quantity: 1
 
 # Recipes
 

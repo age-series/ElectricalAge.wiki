@@ -12,56 +12,54 @@ devices on/off
 
 **Low Voltage Switch** 
 **Crafting Grid**
-Slot 3: Copper_Cable
-Slot 5: Copper_Cable
-Slot 7: Low_Voltage_Cable
-Slot 8: Rubber
-Slot 9: Low_Voltage_Cable
-result: Low_Voltage_Switch
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   |   | Copper_Cable |
+|   | Copper_Cable |   |
+| Low_Voltage_Cable | Rubber | Low_Voltage_Cable |
+
+- Result: Low_Voltage_Switch
+- Quantity: 1
 
 ![Common Switch usage example](img/Switches.png) **Medium
 voltage Switch** 
 **Crafting Grid**
-Slot 3: Copper_Cable
-Slot 4: Rubber
-Slot 5: Copper_Cable
-Slot 6: Rubber
-Slot 7: Medium_Voltage_Cable
-Slot 8: Rubber
-Slot 9: Medium_Voltage_Cable
-result: Medium_Voltage_Switch
+
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   |   | Copper_Cable |
+| Rubber | Copper_Cable | Rubber |
+| Medium_Voltage_Cable | Rubber | Medium_Voltage_Cable |
+
+- Result: Medium_Voltage_Switch
+- Quantity: 1
 
  **High Voltage
 Switch** 
 **Crafting Grid**
-Slot 1: Rubber
-Slot 2: Rubber
-Slot 3: Copper_Cable
-Slot 4: Rubber
-Slot 5: Copper_Cable
-Slot 6: Rubber
-Slot 7: High_Voltage_Cable
-Slot 8: Rubber
-Slot 9: High_Voltage_Cable
-result: High_Voltage_Switch
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Rubber | Rubber | Copper_Cable |
+| Rubber | Copper_Cable | Rubber |
+| High_Voltage_Cable | Rubber | High_Voltage_Cable |
+
+- Result: High_Voltage_Switch
+- Quantity: 1
 
 ![High and Very High Voltage Switches Look diffrent](img/HV_Switch.png)
 **Very High Voltage Switch** 
 **Crafting Grid**
-Slot 1: Rubber
-Slot 2: Rubber
-Slot 3: Copper_Cable
-Slot 4: Rubber
-Slot 5: Copper_Cable
-Slot 6: Rubber
-Slot 7: Very_High_Voltage_Cable
-Slot 8: Rubber
-Slot 9: Very_High_Voltage_Cable
-result: Very_High_Voltage_Switch
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Rubber | Rubber | Copper_Cable |
+| Rubber | Copper_Cable | Rubber |
+| Very_High_Voltage_Cable | Rubber | Very_High_Voltage_Cable |
 
+- Result: Very_High_Voltage_Switch
+- Quantity: 1
 
 ## Usage
 

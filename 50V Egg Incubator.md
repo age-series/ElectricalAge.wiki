@@ -13,17 +13,15 @@ The **50V Egg Incubator** is used to hatch eggs.
 
 **50V Egg Incubator** 
 **Crafting Grid**
-Slot 1: Iron_Ingot
-Slot 2: Glass_Pane
-Slot 3: Glass_Pane
-Slot 4: Small_50V_Tungsten_Heating_Corp
-Slot 6: Glass_Pane
-Slot 7: Cheap_Chip
-Slot 8: Iron_Ingot
-Slot 9: Iron_Ingot
-result: 50V_Egg_Incubator
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+| Iron_Ingot | Glass_Pane | Glass_Pane |
+| Small_50V_Tungsten_Heating_Corp |   | Glass_Pane |
+| Cheap_Chip | Iron_Ingot | Iron_Ingot |
 
+- Result: 50V_Egg_Incubator
+- Quantity: 1
 
 ## Usage
 

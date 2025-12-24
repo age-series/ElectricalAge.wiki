@@ -16,8 +16,13 @@ At the moment has use only in one crafting recipe:
 
 **Creative cable** 
 **Crafting Grid**
-Slot 2: Synthetic_Diamond
-Slot 5: Unreleasedium
-result: Creative_Cable
 
+| Slot 1 | Slot 2 | Slot 3 |
+| --- | --- | --- |
+|   | Synthetic_Diamond |   |
+|   | Unreleasedium |   |
+|   |   |   |
+
+- Result: Creative_Cable
+- Quantity: 1
 
